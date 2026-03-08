@@ -1,0 +1,24 @@
+# ENVIRONMENT FILES
+.env
+.env.local
+.env.*.local
+
+# COMPOSER DEPENDENCIES
+/vendor
+
+# NODE DEPENDENCIES
+node_modules/
+
+# OS FILES
+.DS_Store
+
+# IDE FILES
+.vscode/
+.idea/
+
+# LOG FILES
+*.log
+
+# TEMPORARY FILES
+*.tmp
+*.temp

@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# Serve existing files or directories normally
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+ReWriteRule ^ index.php [L]
+
+# Generic page route
+RewriteRule ^([a-zA-Z0-9-]+)/?$ pages/$1/index.php [L,QSA]
+
+# Room with code parameter
+# RewriteRule ^room/([A-Za-z0-9]+)$ pages/room/index.php?code=$1 [L,QSA]

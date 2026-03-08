@@ -1,0 +1,40 @@
+
+@keyframes fadeIn { 
+    from {opacity:0; transform:translateY(-4px); }
+    to {opacity:1; transform:translateY(0);} 
+}
+
+button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.animate-fade-in-up animate-fade-in { 
+    animation: fadeIn 0.6s ease-out forwards; 
+}
+
+@keyframes fadeInUp {
+    from {opacity:0; transform:scale(0.95) translateY(10px); }
+    to {opacity:1; transform:scale(1) translateY(0);} 
+}
+
+.animate-fade-in-up { 
+    animation: fadeInUp 0.6s cubic-bezier(0.16,1,0.3,1) forwards; 
+}
+
+#create-room-modal ::-webkit-scrollbar {
+     width: 6px; 
+}
+
+#create-room-modal ::-webkit-scrollbar-track {
+     background: transparent; 
+}
+
+#create-room-modal ::-webkit-scrollbar-thumb {
+    background: #233648; border-radius:3px; 
+}
+
+#create-room-modal ::-webkit-scrollbar-thumb:hover {
+    background: #324d67;
+}

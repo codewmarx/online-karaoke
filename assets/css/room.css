@@ -1,0 +1,23 @@
+
+::-webkit-scrollbar { 
+    width: 8px; height: 8px; 
+}
+::-webkit-scrollbar-thumb { 
+    background: #232948; border-radius: 4px; 
+}
+::-webkit-scrollbar-thumb:hover { 
+    background: #323b67; 
+}
+#tab_queue:checked ~ .mobile-tabs label[for="tab_queue"],
+#tab_chat:checked ~ .mobile-tabs label[for="tab_chat"],
+#tab_participants:checked ~ .mobile-tabs label[for="tab_participants"] {
+    color: #c6c8d5;
+    border-bottom-color: #c6c8d5;
+    transition: color 1.5s ease, border-bottom-color 1.5s ease;
+}
+#tab_queue:checked ~ .mobile-tabs label[for="tab_queue"] .material-symbols-outlined,
+#tab_chat:checked ~ .mobile-tabs label[for="tab_chat"] .material-symbols-outlined,
+#tab_participants:checked ~ .mobile-tabs label[for="tab_participants"] .material-symbols-outlined {
+    font-variation-settings: 'FILL' 1;
+    transition: font-variation-settings 1.5s ease;
+}

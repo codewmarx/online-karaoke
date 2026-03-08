@@ -1,0 +1,21 @@
+
+.snow {
+    position: fixed;
+    top: -10px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.7;
+    pointer-events: none;
+    animation-name: snowfall;
+    animation-timing-function: linear;
+  }
+  
+  @keyframes snowfall {
+    to {
+      transform: translateY(110vh);
+    }
+  }
+
+  
+
+  

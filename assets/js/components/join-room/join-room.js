@@ -8,6 +8,8 @@ export function initJoinRoom(modal) {
     const input = modal.querySelector('#join-room-code');
     const submitBtn = modal.querySelector('#join-room-submit');
 
+    if (!input || !submitBtn) return;
+
     enforceUpperCaseMaxLength(input, 6);
 
     submitBtn.addEventListener('click', (e) => {

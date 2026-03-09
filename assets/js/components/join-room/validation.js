@@ -7,7 +7,7 @@ export function validateJoinRoom() {
         errors.roomCode = 'Room code is required';
     } 
     else if (!/^[A-Z0-9]{6}$/.test(code)) {
-        errors.roomCode = 'Room code must be exactly 6 letter or numbers.';
+        errors.roomCode = 'Room code must be exactly 6 alphanumeric characters.';
     }
     
     return {

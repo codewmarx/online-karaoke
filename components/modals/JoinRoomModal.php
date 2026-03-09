@@ -16,7 +16,11 @@
 
       <div class="modal-body flex-1 overflow-y-auto px-6 py-4 flex flex-col gap-6">
         <div class="flex flex-col gap-2">
-          <label for="room-code" class="text-white text-sm font-medium">Room Code *</label>
+          <label for="room-code" class="text-white text-sm font-medium">Room Code 
+            <span class="text-red-400">
+              *
+            </span>
+          </label>
           <input id="join-room-code" type="text" placeholder="Enter 6-character room code" required class="w-full rounded-lg bg-[#233648] border border-transparent placeholder-[#92adc9] text-white p-2 text-sm outline-none focus:border-emerald-500 focus:ring-1 focus:ring-[#137fec] transition-all">
           <p class="text-red-400 text-xs hidden" data-error="join-room-code"></p>
         </div>

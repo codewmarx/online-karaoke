@@ -28,11 +28,9 @@ export function initJoinRoom(modal) {
         }
         
         const code = input.value.trim().toUpperCase();
-
         setButtonState(submitBtn, 'joining');
-
+        modal.classList.add('pointer-events-none');
         goToRoom(code);
-
     });
 
 }

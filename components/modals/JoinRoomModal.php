@@ -24,7 +24,15 @@
 
       <div class="modal-footer flex items-center justify-end gap-3 px-6 py-5 bg-[#111a22] border-t border-[#233648]">
           <button class="modal-cancel px-5 py-2.5 rounded-lg text-sm font-medium text-[#92adc9] hover:text-white hover:bg-[#233648] transition-colors">Cancel</button>
-          <button id="join-room-submit" type="submit" class="px-5 py-2.5 rounded-lg text-sm font-medium bg-black text-white transition-all">Join Room</button>
+          <button 
+            id="join-room-submit" 
+            type="submit" 
+            class="flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-medium bg-black text-white transition-all">
+            <span class="btn-spinner hidden w-4 h-4 border-2 border-white/40 border-t-white rounded-full animate-spin"></span>
+            <span class="btn-text">
+              Join Room
+            </span>
+          </button>
       </div>
 
     </div>

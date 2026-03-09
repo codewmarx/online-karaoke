@@ -34,18 +34,6 @@ if (preg_match('#^/room/([A-Za-z0-9]{6})$#', $requestPath, $matches)) {
     exit;
 }
 
-$uri = trim(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH), '/');
-$uri = str_replace('online-karaoke/', '', $uri);
-
-if (preg_match('#^room/([A-Za-z0-9]{6})$#', $uri, $matches)) {
-    require_once BASE_PATH . '/app/Controllers/RoomController.php';
-    require_once BASE_PATH . '/app/Services/RoomService.php';
-    require_once BASE_PATH . '/app/Repositories/RoomRepository.php';
-
-    (new RoomController())->show($matches[1]);
-    exit;
-}
-
 /*
 |----------
 | Fallback

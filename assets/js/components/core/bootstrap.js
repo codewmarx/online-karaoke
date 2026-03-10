@@ -25,6 +25,11 @@ document.addEventListener('DOMContentLoaded', () => {
     if (createdMessage) {
         notify.success(createdMessage);
     }
+
+    const roomFoundMessage = flash.get('room_found')
+    if (roomFoundMessage) {
+        notify.success(roomFoundMessage);
+    }
 });
 
 function getRoomCodeFromURL() {

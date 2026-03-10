@@ -4,7 +4,7 @@ import { enforceUpperCaseMaxLength } from '../utils/input-format.js';
 import { goToRoom } from '../core/navigation.js';
 import { setButtonState } from '../ui/button-state.js';
 import { resetForm } from '../utils/reset-form.js';
-import { notify } from '../ui/notification.js';
+import { flash } from '../ui/flash.js';
 
 export function initJoinRoom(modal) {
 
@@ -15,7 +15,7 @@ export function initJoinRoom(modal) {
 
     enforceUpperCaseMaxLength(input, 6);
 
-    submitBtn.addEventListener('click', async (e) => {
+    submitBtn.addEventListener('click', (e) => {
         console.log('clicked');
         e.preventDefault();
 
@@ -30,9 +30,12 @@ export function initJoinRoom(modal) {
         }
         
         const code = input.value.trim().toUpperCase();
+
         setButtonState(submitBtn, 'joining');
         modal.classList.add('pointer-events-none');
-        notify.success('Room found! Joining now...');
+
+        flash.set('room_found', 'Room found. Enter your username to continue.');
+        
         goToRoom(code);
     });
 

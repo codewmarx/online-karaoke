@@ -25,7 +25,13 @@ const VARIANTS = {
         color: 'text-emerald-400',
         duration: 2500,
         allowAction: false
-    }
+    },
+    info: {
+        icon : 'info',
+        color: 'text-blue-500',
+        duration: 5000,
+        allowAction: false
+    },
 };
 
 function applyVariant(type) {
@@ -100,6 +106,29 @@ function copy(message, options = {}) {
     hideTimeout = setTimeout(hide, variant.duration);
 }
 
+function info(message, options = {}) {
+    if (!notification || !messageEl) return;
+
+    const { onAction } = options;
+    const variant = VARIANTS.info;
+
+    applyVariant('info');
+
+    messageEl.textContent = message;
+    notification.classList.remove('hidden');
+
+    if (actionEl && typeof onAction === 'function') {
+        actionEl.classList.remove('hidden');
+        actionEl.onclick = () => {
+            hide();
+            onAction();
+        };
+    }
+
+    clearTimeout(hideTimeout);
+    hideTimeout = setTimeout(hide, variant.duration);
+}
+
 function hide() {
     if (!notification) return;
     notification.classList.add('hidden');
@@ -115,4 +144,5 @@ export const notify = {
     success,
     copy,
     hide,
+    info,
 };

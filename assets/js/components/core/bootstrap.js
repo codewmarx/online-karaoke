@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const roomFoundMessage = flash.get('room_found')
     if (roomFoundMessage) {
-        notify.success(roomFoundMessage);
+        notify.info(roomFoundMessage);
     }
 });
 

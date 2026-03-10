@@ -40,5 +40,5 @@ if (preg_match('#^/room/([A-Za-z0-9]{6})$#', $requestPath, $matches)) {
 |----------
 */
 http_response_code(404);
-echo "404 - Page Not Found";
+require_once __DIR__ . '/pages/errors/404.php';
 exit;

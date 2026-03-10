@@ -15,7 +15,7 @@ export function initCopyRoomCode(container) {
         iconEl.classList.add('text-emerald-400');
         iconEl.classList.remove('group-hover:text-white');
 
-        notify.copy('Room code copied successfully!');
+        notify.copied('Room code copied successfully!');
 
         clearTimeout(resetTimeout);
         resetTimeout = setTimeout(() => {

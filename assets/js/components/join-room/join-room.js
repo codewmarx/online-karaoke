@@ -3,6 +3,7 @@ import { showErrors, clearErrors } from './ui.js';
 import { enforceUpperCaseMaxLength } from '../utils/input-format.js';
 import { goToRoom } from '../core/navigation.js';
 import { setButtonState } from '../ui/button-state.js';
+import { resetForm } from '../utils/reset-form.js';
 
 export function initJoinRoom(modal) {
 
@@ -29,8 +30,20 @@ export function initJoinRoom(modal) {
         
         const code = input.value.trim().toUpperCase();
         setButtonState(submitBtn, 'joining');
-        modal.classList.add('pointer-events-none');
+        
         goToRoom(code);
+    });
+
+    window.addEventListener('pageshow', () => {
+        const input = document.querySelector('#join-room-code');
+        const modal = document.getElementById('join-room-modal');
+
+        if (input) {
+            input.value = '';
+        }
+
+        if (!modal) return;
+        resetForm(modal);
     });
 
 }

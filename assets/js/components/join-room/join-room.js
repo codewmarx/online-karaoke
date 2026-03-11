@@ -35,10 +35,9 @@ export function initJoinRoom(modal) {
         modal.classList.add('pointer-events-none');
 
         flash.set('room_found', 'Room found. Enter your username to continue.');
-        
+            
         goToRoom(code);
     });
-
 
     window.addEventListener('pageshow', () => {
         if (!modal) return;

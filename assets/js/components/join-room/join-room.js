@@ -40,11 +40,11 @@ export function initJoinRoom(modal) {
     });
 
 
-    window.addEventListener('pageshow', (event) => {
-        if (!event.persisted) return;
-
-        resetForm(modal);
+    window.addEventListener('pageshow', () => {
+        if (!modal) return;
         
+        resetForm(modal);
+
         setButtonState(submitBtn, 'idle', { text: 'Join Room' });
         
         modal.classList.remove('pointer-events-none');

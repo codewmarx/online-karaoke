@@ -12,7 +12,7 @@ class Flash
         if (!isset($_SESSION['_flash'][$key])) {
             return null;
         }
-
+ 
         $message = $_SESSION['_flash'][$key];
         unset($_SESSION['_flash'][$key]);
 

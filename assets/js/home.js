@@ -1,3 +1,4 @@
+import './components/core/bootstrap.js';
 import { 
     initCreateRoomModal,
     openCreateRoomModal,
@@ -6,6 +7,7 @@ import {
 } from "./components/modal.js"; 
 
     document.addEventListener('DOMContentLoaded', () => {
+        console.log('BOOTSTRAP LOADED');
         initCreateRoomModal();
         initJoinRoomModal();
 

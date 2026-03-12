@@ -3,6 +3,7 @@
 require_once __DIR__ . '/config/bootstrap.php';
 require_once __DIR__ . '/config/app.php';
 
+require_once __DIR__ . '/helpers/Flash.php';
 require_once __DIR__ . '/app/Controllers/RoomController.php';
 require_once __DIR__ . '/app/Services/RoomService.php';
 require_once __DIR__ . '/app/Repositories/RoomRepository.php';

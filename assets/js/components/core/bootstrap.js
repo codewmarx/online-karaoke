@@ -5,6 +5,14 @@ import { notify } from '../ui/notification.js';
 
 document.addEventListener('DOMContentLoaded', () => {
     console.log('BOOTSTRAP RUNNING');
+    console.log('SERVER FLASH: ', window.SERVER_FLASH);
+
+    const serverFlash = window.SERVER_FLASH || {};
+
+    if (serverFlash.room_not_found) {
+        notify.error(serverFlash.room_not_found);
+    }
+
     const roomCode = getRoomCodeFromURL();
     if (!roomCode) {
         console.error('No room code found in URL');
@@ -26,11 +34,16 @@ document.addEventListener('DOMContentLoaded', () => {
         notify.success(createdMessage);
     }
 
-    const roomFoundMessage = flash.get('room_found')
+    const roomFoundMessage = flash.get('room_found');
     if (roomFoundMessage) {
         notify.info(roomFoundMessage);
     }
-});
+
+    const errorMessage = flash.get('room_not_found');
+    if (errorMessage) {
+        notify.error(errorMessage);
+    }
+}); 
 
 function getRoomCodeFromURL() {
     return window.ROOM_CODE ?? null;

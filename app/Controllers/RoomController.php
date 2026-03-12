@@ -10,6 +10,7 @@ class RoomController
 
         if (!$room) {
             Flash::set('room_not_found', "Room {$roomCode} does not exist.");
+            error_log('FLASH STORED');
             header('Location: ' . BASE_URL);
             exit;
         }

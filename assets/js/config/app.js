@@ -1,5 +1,5 @@
 
 /**
- * hin kuti hin nga URL path jk
+ * Root directory of the project
  */
 export const API_BASE = '/online-karaoke';

@@ -55,8 +55,16 @@ import { initJoinRoom } from './join-room/join-room.js';
         document.getElementById('join-room-modal')?.classList.remove('hidden');
 
         const input  = document.getElementById('join-room-code');
+        const submitBtn = document.getElementById('join-room-submit');
 
         setTimeout(() => {
             input?.focus();
+            input?.select();
         }, 100);
+
+        input.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                submitBtn?.click();
+            }
+        });
     }

@@ -1,5 +1,6 @@
 import { initEnterUsername } from '../../components/enter-username/enter-username.js';
 import { initCopyRoomCode } from '../enter-username/containerState.js';
+import { openJoinRoomModal } from '../modal.js';
 import { flash } from '../ui/flash.js';
 import { notify } from '../ui/notification.js';
 
@@ -11,6 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (serverFlash.room_not_found) {
         notify.error(serverFlash.room_not_found);
+
+        openJoinRoomModal();
     }
 
     const roomCode = getRoomCodeFromURL();

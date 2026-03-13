@@ -44,9 +44,6 @@ export function initJoinRoom(modal) {
         if (!modal) return;
         
         resetForm(modal);
-
-        openJoinRoomModal();
-
         setButtonState(submitBtn, 'idle', { text: 'Join Room' });
         
         modal.classList.remove('pointer-events-none');

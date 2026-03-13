@@ -10,7 +10,7 @@ const VARIANTS = {
     error: {
         icon: 'error',
         color: 'text-red-500',
-        duration: 7000,
+        duration: 5000,
     },
     success: {
         icon: 'task_alt',

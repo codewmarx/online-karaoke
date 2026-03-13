@@ -53,4 +53,10 @@ import { initJoinRoom } from './join-room/join-room.js';
     
     export function openJoinRoomModal() {
         document.getElementById('join-room-modal')?.classList.remove('hidden');
+
+        const input  = document.getElementById('join-room-code');
+
+        setTimeout(() => {
+            input?.focus();
+        }, 100);
     }

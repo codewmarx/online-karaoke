@@ -5,7 +5,6 @@ import { goToRoom } from '../core/navigation.js';
 import { setButtonState } from '../ui/button-state.js';
 import { resetForm } from '../utils/reset-form.js';
 import { flash } from '../ui/flash.js';
-import { openJoinRoomModal } from '../modal.js';
 
 export function initJoinRoom(modal) {
 

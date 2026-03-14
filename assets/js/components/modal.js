@@ -31,11 +31,18 @@ import { initJoinRoom } from './join-room/join-room.js';
         document.getElementById('create-room-modal')?.classList.remove('hidden');
 
         const createRoomInput = document.getElementById('room-name');
+        const createRoomSubmit = document.getElementById('create-room-submit'); 
 
         setTimeout(() => {
             createRoomInput?.focus();
             createRoomInput?.select();
         }, 100);
+
+        createRoomInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                createRoomSubmit?.click();
+            }
+        });
     }
 
     // join room

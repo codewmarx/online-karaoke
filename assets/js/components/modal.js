@@ -29,6 +29,13 @@ import { initJoinRoom } from './join-room/join-room.js';
 
     export function openCreateRoomModal() {
         document.getElementById('create-room-modal')?.classList.remove('hidden');
+
+        const createRoomInput = document.getElementById('room-name');
+
+        setTimeout(() => {
+            createRoomInput?.focus();
+            createRoomInput?.select();
+        }, 100);
     }
 
     // join room

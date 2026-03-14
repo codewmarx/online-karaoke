@@ -7,6 +7,7 @@ import { notify } from '../ui/notification.js';
 document.addEventListener('DOMContentLoaded', () => {
     console.log('BOOTSTRAP RUNNING');
     console.log('SERVER FLASH: ', window.SERVER_FLASH);
+    console.log('SESSION STORAGE:', {...sessionStorage});
 
     const serverFlash = window.SERVER_FLASH || {};
 

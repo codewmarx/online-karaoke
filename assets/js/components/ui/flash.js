@@ -5,6 +5,12 @@
  */
 export const flash = {
     set(key, value) {
+
+        // clear any existing flash messages to avoid conflicts
+        Object.keys(sessionStorage)
+            .filter(k => k.startsWith('flash_'))
+            .forEach(k => sessionStorage.removeItem(k));
+
         sessionStorage.setItem(`flash_${key}`, value);
     },
 

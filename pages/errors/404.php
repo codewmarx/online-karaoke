@@ -25,6 +25,13 @@ ob_start();
             Ooops! It looks like you are 
             trying to access a room that does not exist or has been removed.
         </p>
+
+        <div class="flex justify-center">
+            <a href="<?= BASE_URL ?>"
+            class="px-6 py-2 border-2 border-primary rounded-full">
+                Back to Home 
+            </a>
+        </div>
     </div>
 </div>
 

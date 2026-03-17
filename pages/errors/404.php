@@ -28,7 +28,7 @@ ob_start();
 
         <div class="flex justify-center">
             <a href="<?= BASE_URL ?>"
-            class="px-6 py-2 border-2 border-primary rounded-full">
+            class="px-6 py-2 border-2 border-primary text-primary font-semibold hover:bg-primary/10 hover:text-white transition-colors rounded-full">
                 Back to Home 
             </a>
         </div>

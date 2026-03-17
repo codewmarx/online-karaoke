@@ -6,7 +6,7 @@ ob_start();
 
 ?>
 
-<div class="flex items-center justify-center min-h-screen p-6 bg-background-dark">
+<div class="flex items-center justify-center min-h-screen p-6 bg-background-black">
     <div class="max-w-md w-full flex flex-col items-center text-center space-y-8">
         <div class="flex items-center justify-center w-14 h-14 rounded-xl bg-surface-dark border border-border-dark">
             <span class="material-symbols-outlined text-text-secondary text-3xl">

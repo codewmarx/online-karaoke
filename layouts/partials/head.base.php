@@ -21,6 +21,7 @@ tailwind.config = {
                 "primary-hover": "#2bc968",
                 "background-light": "#f6f8f7",
                 "background-dark": "#112117",
+                "background-black": "#0b0b0c",
                 "surface-dark": "#1c2e24",
                 "border-dark": "#2a4034",
                 "text-secondary": "#9eb7a8",

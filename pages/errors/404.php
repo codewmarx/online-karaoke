@@ -8,15 +8,17 @@ ob_start();
 
 <div class="flex items-center justify-center min-h-screen p-6 bg-background-dark">
     <div class="max-w-md w-full flex flex-col items-center text-center space-y-8">
-        <div class="flex items-center justify-center w-24 h-24 rounded-full bg-surface-dark">
-            <span class="material-symbols-outlined text-primary text-6xl">
-                mic_off
+        <div class="flex items-center justify-center w-14 h-14 rounded-xl bg-surface-dark border border-border-dark">
+            <span class="material-symbols-outlined text-text-secondary text-3xl">
+                search_off
             </span>
         </div>
 
         <div class="space-y-2">
-            <h1 class="text-8xl font-bold tracking-tighter">404</h1>
-            <h2 class="text-xl font-semibold text-text-secondary">
+            <h1 class="text-8xl font-bold tracking-tighter">
+                404
+            </h1>
+            <h2 class="text-2lg font-semibold text-text-secondary">
                 Page Not Found
             </h2>
         </div>
@@ -27,9 +29,9 @@ ob_start();
         </p>
 
         <div class="flex justify-center">
-            <a href="<?= BASE_URL ?>"
-            class="px-6 py-2 border-2 border-primary text-primary font-semibold hover:bg-primary/10 hover:text-white transition-colors rounded-full">
-                Back to Home 
+            <a href="<?= BASE_URL ?> 
+            "class="px-4 py-2 text-sm font-medium bg-surface-dark border border-border-dark rounded-md hover:bg-surface-dark/80 transition">
+                Back to home
             </a>
         </div>
     </div>

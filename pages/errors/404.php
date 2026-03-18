@@ -1,6 +1,6 @@
 <?php 
 
-$title = "404 - Room Not Found";
+$title = "404 - Page Not Found";
 
 ob_start();
 
@@ -25,7 +25,7 @@ ob_start();
 
         <p class="text-text-secondary max-w-sm leading-relaxed">
             Ooops! It looks like you are 
-            trying to access a room that does not exist or has been removed.
+            trying to access a page that does not exist or has been removed.
         </p>
 
         <div class="flex justify-center">

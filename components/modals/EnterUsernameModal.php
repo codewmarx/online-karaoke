@@ -35,6 +35,15 @@
         <input id="username" type="text" placeholder="ex. Relapse Queen" autofocus autocomplete="off" class="w-full rounded-lg bg-[#233648] border border-transparent placeholder-[#92adc9] text-white p-2 text-sm outline-none focus:border-emerald-500 focus:ring-1 focus:ring-[#137fec] transition-all">
         <p class="text-red-400 text-xs hidden" data-error="username"></p>
       </div>
+      
+      <div id="passwordField" class="flex flex-col gap-1.5">
+        <label for="username" class="text-white text-sm font-medium">
+          Room Password *
+        </label>
+        <input id="room-pass" type="password" name="password" placeholder="Enter room password" autocomplete="off"
+        class="w-full rounded-lg bg-[#233648] border border-transparent placeholder-[#92adc9] text-white p-2 text-sm outline-none focus:border-emerald-500 focus:ring-1 focus:ring-[#137fec] transition-all">
+        <p class="text-red-400 text-xs hidden" data-error="username"></p>
+      </div>
     </div>
 
     <div class="modal-footer flex items-center justify-end px-6 py-5 bg-[#111a22] border-t border-[#233648]">

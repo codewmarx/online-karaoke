@@ -23,6 +23,20 @@ class RoomService
 
         return $room;
     }
+
+    public function findRoomInfoByCode(string $roomCode): ?array
+    {
+        $response = supabaseRequest(
+            'GET',
+            '/rest/v1/rooms?room_code=eq.' . urlencode($roomCode) . '&select=room_code,room_password',
+        );
+
+        if ($response['status'] >= 400 || empty($response['data'])) {
+            return null;
+        }
+
+        return $response['data'][0];
+    }
 }
 
 ?>

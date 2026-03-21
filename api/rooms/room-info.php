@@ -35,7 +35,7 @@ if (!$roomCode || strlen($roomCode) !==  6) {
  */
 $response = supabaseRequest(
     'GET',
-    '/rest/v1/rooms?room_code=eq.' . $roomCode . '$select=room_code,room_password',
+    '/rest/v1/rooms?room_code=eq.' . $roomCode . '&select=room_code,room_password',
 );
 
 if ($response['status'] >= 400) {
@@ -54,7 +54,7 @@ if (!$room) {
 }
 
 /**
- *  only expose what the frontend needs, which is the room code and whether the room is password protected
+ * we only expose what the frontend needs, which is the room code and whether the room is password protected
  */
 $hasPassword = !empty($room['room_password']);
 

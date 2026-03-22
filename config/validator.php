@@ -31,6 +31,8 @@
             handleError('ROOM_CODE_REQUIRED');
         }
 
+        $code = strtoupper($code);
+
         if (!preg_match('/^[A-Z0-9]{6}$/', $code)) {
             handleError('INVALID_ROOM_CODE');
         }

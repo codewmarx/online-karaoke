@@ -25,4 +25,17 @@
         return filter_var($data[$key] ?? false, FILTER_VALIDATE_BOOLEAN);
     }
 
+    function validateRoomCode(?string $code): string
+    {
+        if (!$code) {
+            handleError('ROOM_CODE_REQUIRED');
+        }
+
+        if (!preg_match('/^[A-Z0-9]{6}$/', $code)) {
+            handleError('INVALID_ROOM_CODE');
+        }
+
+        return $code;
+    }
+
 ?>

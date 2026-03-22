@@ -4,7 +4,7 @@ class RoomService
 {
     private RoomRepository $repository;
 
-    public function __construct()
+    public function __construct(?RoomRepository $repository = null)
     {
         $this->repository = $repository ?? new RoomRepository();
     }

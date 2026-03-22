@@ -26,9 +26,7 @@ class RoomService
 
     public function getRoomInfo(string $roomCode): ?array
     {
-        if (!preg_match('/^[A-Z0-9]{6}$/', $roomCode)) {
-            return null;
-        }
+        $roomCode = validateRoomCode($roomCode);
 
         $room = $this->repository->findRoomInfoByCode($roomCode);
 

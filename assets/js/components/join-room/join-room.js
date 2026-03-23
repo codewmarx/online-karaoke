@@ -15,7 +15,7 @@ export function initJoinRoom(modal) {
 
     enforceUpperCaseMaxLength(input, 6);
 
-    submitBtn.addEventListener('click', (e) => {
+    submitBtn.addEventListener('click', async (e) => {
         console.log('clicked');
         e.preventDefault();
 

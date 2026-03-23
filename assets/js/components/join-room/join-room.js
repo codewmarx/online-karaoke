@@ -5,6 +5,8 @@ import { goToRoom } from '../core/navigation.js';
 import { setButtonState } from '../ui/button-state.js';
 import { resetForm } from '../utils/reset-form.js';
 import { flash } from '../ui/flash.js';
+import { getRoomInfo } from '../../services/rooms.js';
+import { notify } from '../ui/notification.js';
 
 export function initJoinRoom(modal) {
 
@@ -34,9 +36,26 @@ export function initJoinRoom(modal) {
         setButtonState(submitBtn, 'joining');
         modal.classList.add('pointer-events-none');
 
-        flash.set('room_found', 'Room found. Enter your username to continue.');
+        try {
+            const room = await getRoomInfo(code);
+
+            if (room.has_password) {
+                showpPasswordField(modal);
+
+                setButtonState(submitBtn, 'idle', { text: 'Join Room' });
+                modal.classList.remove('pointer-events-none');
+
+                return;
+            }
             
-        goToRoom(code);
+            flash.set('room_found', 'Room found. Enter your username to continue.');
+            goToRoom(code);
+        } catch (err) {
+            notify.error(err.message);
+
+            setButtonState(submitBtn, 'idle', { text: 'Join Room' });
+            modal.classList.remove('pointer-events-none');
+        }
     });
 
     window.addEventListener('pageshow', () => {

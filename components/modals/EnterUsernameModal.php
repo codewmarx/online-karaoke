@@ -36,7 +36,7 @@
         <p class="text-red-400 text-xs hidden" data-error="username"></p>
       </div>
       
-      <div id="passwordField" class="flex flex-col gap-1.5">
+      <div id="passwordField" class="flex flex-col gap-1.5 hidden">
         <label for="username" class="text-white text-sm font-medium">
           Room Password *
         </label>

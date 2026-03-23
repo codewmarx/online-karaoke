@@ -50,6 +50,7 @@ export function initJoinRoom(modal) {
             
             flash.set('room_found', 'Room found. Enter your username to continue.');
             goToRoom(code);
+            
         } catch (err) {
             notify.error(err.message);
 

@@ -52,5 +52,5 @@ import { handleApiError } from "./error-handler.js";
             throw err;
         }
 
-        return data.data
+        return data.data;
     }

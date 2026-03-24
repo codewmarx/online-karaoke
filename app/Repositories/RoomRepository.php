@@ -1,5 +1,7 @@
 <?php
 
+namespace App\Repositories;
+
 require_once __DIR__ . '/../../config/supabase.php';
 
 class RoomRepository

@@ -11,7 +11,7 @@
             'COOLDOWN_ACTIVE' => 'Please wait before creating another room',
             'INTERNAL_ERROR' => 'Failed to create room',
 
-            'ROOM_NOT_FOUND' => 'Room not found',
+            'ROOM_NOT_FOUND' => 'Room not found.',
             'ROOM_CODE_REQUIRED' => 'Room code is required',
             'INVALID_ROOM_CODE' => 'Invalid room code format.',
         ];

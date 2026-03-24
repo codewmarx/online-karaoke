@@ -1,5 +1,10 @@
 <?php
 
+namespace App\Controllers;
+
+use App\Services\RoomService;
+use App\Helpers\Flash;
+
 class RoomController
 {
     public function show(string $roomCode): void

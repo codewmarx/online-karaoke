@@ -1,5 +1,9 @@
 <?php 
 
+namespace App\Services;
+
+use App\Repositories\RoomRepository;
+
 class RoomService
 {
     private RoomRepository $repository;

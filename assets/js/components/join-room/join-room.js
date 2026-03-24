@@ -40,7 +40,7 @@ export function initJoinRoom(modal) {
             const room = await getRoomInfo(code);
 
             if (room.has_password) {
-                showpPasswordField(modal);
+                showPasswordField(modal);
 
                 setButtonState(submitBtn, 'idle', { text: 'Join Room' });
                 modal.classList.remove('pointer-events-none');

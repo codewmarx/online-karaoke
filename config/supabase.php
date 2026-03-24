@@ -35,6 +35,7 @@
         $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 
         if ($response === false) {
+            error_log('Supabase request error: ' . curl_error($ch));
             throw new InvalidArgumentException('Supabase request failed');
         }
 

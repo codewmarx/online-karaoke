@@ -1,5 +1,7 @@
 <?php
 
+namespace App\Helpers;
+
 class Flash
 {
     public static function set(string $key, string $message): void

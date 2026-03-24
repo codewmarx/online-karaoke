@@ -2,19 +2,18 @@
 
     declare(strict_types=1);
 
-    $SUPABASE_URL = $_ENV['SUPABASE_URL'] ?? null;
-    $SUPABASE_KEY = $_ENV['SUPABASE_SERVICE_ROLE_KEY'] ?? null;
-
-    if (!$SUPABASE_URL || !$SUPABASE_KEY) {
-        throw new InvalidArgumentException('Supabase configuration is missing');
-    }
-
     function supabaseRequest(
         string $method, 
         string $endpoint, 
         array $payload = []
     ): array {
-        global $SUPABASE_KEY, $SUPABASE_URL;
+
+        $SUPABASE_URL = $_ENV['SUPABASE_URL'] ?? null;
+        $SUPABASE_KEY = $_ENV['SUPABASE_SERVICE_ROLE_KEY'] ?? null;
+    
+        if (!$SUPABASE_URL || !$SUPABASE_KEY) {
+            throw new InvalidArgumentException('Supabase configuration is missing');
+        }
 
         $ch = curl_init();
 
@@ -35,7 +34,9 @@
         $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 
         if ($response === false) {
-            error_log('Supabase request error: ' . curl_error($ch));
+            // error_log('Supabase cURL error: ' . curl_error($ch));
+            $error = curl_error($ch);    
+            curl_close($ch);
             throw new InvalidArgumentException('Supabase request failed');
         }
 

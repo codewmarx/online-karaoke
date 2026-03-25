@@ -6,8 +6,8 @@ require_once __DIR__ . '/../../config/bootstrap.php';
 require_once __DIR__ . '/../../config/validator.php';
 require_once __DIR__ . '/../../config/error-handler.php';
 require_once __DIR__ . '/../../config/response.php';
-require_once __DIR__ . '/../../app/Services/RoomService.php';
-require_once __DIR__ . '/../../app/Repositories/RoomRepository.php';
+
+use App\Services\RoomService;
 
 header('Content-Type: application/json');
 

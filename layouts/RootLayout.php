@@ -1,5 +1,8 @@
 <?php
 $content = $content ?? '';
+
+use App\Helpers\Flash;
+
 ?>
 
 <!DOCTYPE html>
@@ -14,9 +17,6 @@ $content = $content ?? '';
 <body class="font-sans antialiased bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col">
     <?php echo $content; ?>
 
-    <?php require __DIR__ . '/partials/notification.php' ?>
-
-    <?php require_once BASE_PATH . '/helpers/Flash.php'; ?>
     <?php $roomNotFound = Flash::pull('room_not_found'); ?>
     
     <?php require __DIR__ . '/partials/footer.php' ?>

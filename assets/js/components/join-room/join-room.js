@@ -77,5 +77,5 @@ function showPasswordField(modal) {
     if (!passwordContainer) return;
 
     passwordContainer.classList.remove('hidden');
-    notify.info('This room is password protected.');
+    notify.info('Password required to join this room.');
 }

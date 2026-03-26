@@ -1,8 +1,5 @@
 <?php
 $content = $content ?? '';
-
-use App\Helpers\Flash;
-
 ?>
 
 <!DOCTYPE html>
@@ -16,16 +13,12 @@ use App\Helpers\Flash;
 
 <body class="font-sans antialiased bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col">
     <?php echo $content; ?>
-
-    <?php $roomNotFound = Flash::pull('room_not_found'); ?>
     
     <?php require __DIR__ . '/partials/footer.php' ?>
     <?php echo $scripts ?? ''; ?>
 
     <script>
-        window.SERVER_FLASH = {
-        room_not_found: <?= json_encode($roomNotFound) ?>
-        };
+        window.SERVER_FLASH = <?= json_encode($serverFlash ?? []) ?>;
     </script>
 
 </body> 

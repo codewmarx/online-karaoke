@@ -2,6 +2,8 @@
 <?php
   require_once __DIR__ . '/../../config/app.php';
 
+  use App\Helpers\Flash;
+
   $title = 'Karaoke Room - Sing Together, Anywhere';
 
   //scripts
@@ -10,6 +12,10 @@
   $scripts .= '<script type="module" src="' . BASE_URL . '/assets/js/home.js"></script>';
   
   ob_start();
+
+  $serverFlash = [
+    'room_not_found' => Flash::pull('room_not_found'),
+  ];
 
   require_once BASE_PATH . '/components/modals/CreateRoomModal.php';
   require_once BASE_PATH . '/components/modals/JoinRoomModal.php';

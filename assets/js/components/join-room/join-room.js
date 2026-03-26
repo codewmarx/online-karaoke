@@ -70,3 +70,12 @@ export function initJoinRoom(modal) {
     });
 
 }
+
+function showPasswordField(modal) {
+    const passwordContainer = modal.querySelector('#join-password-field');
+
+    if (!passwordContainer) return;
+
+    passwordContainer.classList.remove('hidden');
+    notify.info('This room is password protected.');
+}

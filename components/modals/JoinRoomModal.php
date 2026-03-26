@@ -24,6 +24,15 @@
           <input id="join-room-code" type="text" placeholder="Enter 6-character room code" required class="w-full rounded-lg bg-[#233648] border border-transparent placeholder-[#92adc9] text-white p-2 text-sm outline-none focus:border-emerald-500 focus:ring-1 focus:ring-[#137fec] transition-all">
           <p class="text-red-400 text-xs hidden" data-error="join-room-code"></p>
         </div>
+        <div id="join-password-field" class="flex flex-col gap-2 hidden">
+          <label for="room-password" class="text-white text-sm font-medium">Room Password 
+            <span class="text-red-400">
+              *
+            </span>
+          </label>
+          <input id="join-room-password" type="password" placeholder="Enter room password" required class="w-full rounded-lg bg-[#233648] border border-transparent placeholder-[#92adc9] text-white p-2 text-sm outline-none focus:border-emerald-500 focus:ring-1 focus:ring-[#137fec] transition-all">
+          <p class="text-red-400 text-xs hidden" data-error="room-password"></p>
+        </div>
       </div>
 
       <div class="modal-footer flex items-center justify-end gap-3 px-6 py-5 bg-[#111a22] border-t border-[#233648]">

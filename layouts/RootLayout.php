@@ -14,6 +14,7 @@ $content = $content ?? '';
 <body class="font-sans antialiased bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col">
     <?php echo $content; ?>
     
+    <?php require __DIR__ . '/partials/notification.php' ?>
     <?php require __DIR__ . '/partials/footer.php' ?>
     <?php echo $scripts ?? ''; ?>
 

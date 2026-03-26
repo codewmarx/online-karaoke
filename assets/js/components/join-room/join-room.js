@@ -52,7 +52,8 @@ export function initJoinRoom(modal) {
             goToRoom(code);
             
         } catch (err) {
-            notify.error(err.message);
+            console.log('API ERROR: ', err);
+            notify.error(err.message || 'Room not found') ;
 
             setButtonState(submitBtn, 'idle', { text: 'Join Room' });
             modal.classList.remove('pointer-events-none');

@@ -40,7 +40,10 @@ export function initJoinRoom(modal) {
             const room = await getRoomInfo(code);
 
             if (room.has_password) {
-                showPasswordField(modal);
+
+                setTimeout( () => {
+                    showPasswordField(modal);
+                }, 300); 
 
                 setButtonState(submitBtn, 'idle', { text: 'Join Room' });
                 modal.classList.remove('pointer-events-none');
@@ -77,5 +80,5 @@ function showPasswordField(modal) {
     if (!passwordContainer) return;
 
     passwordContainer.classList.remove('hidden');
-    notify.info('Password required to join this room.');
+    notify.info('Password is required to join this room.');
 }

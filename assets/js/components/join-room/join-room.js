@@ -40,12 +40,9 @@ export function initJoinRoom(modal) {
             const room = await getRoomInfo(code);
 
             if (room.has_password) {
-
-                setTimeout( () => {
-                    showPasswordField(modal);
-                }, 300); 
-
-                setButtonState(submitBtn, 'idle', { text: 'Join Room' });
+                showPasswordField(modal);
+                
+                setButtonState(submitBtn, 'idle', { text: 'Enter Password' });
                 modal.classList.remove('pointer-events-none');
 
                 return;
@@ -75,10 +72,12 @@ export function initJoinRoom(modal) {
 }
 
 function showPasswordField(modal) {
-    const passwordContainer = modal.querySelector('#join-password-field');
+    const el = modal.querySelector('#join-password-field');
+    if (!el) return;
 
-    if (!passwordContainer) return;
-
-    passwordContainer.classList.remove('hidden');
-    notify.info('Password is required to join this room.');
+    el.classList.remove('opacity-0', 'max-h-0');
+    el.classList.add('opacity-100', 'max-h-40');
+ 
+    const input = el.querySelector('input');
+    if (input) input.focus();
 }

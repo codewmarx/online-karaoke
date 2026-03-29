@@ -32,9 +32,8 @@
           </label>
           <input id="join-room-password" type="password" placeholder="Enter room password" required class="w-full rounded-lg bg-[#233648] border border-transparent placeholder-[#92adc9] text-white p-2 text-sm outline-none focus:border-emerald-500 focus:ring-1 focus:ring-[#137fec] transition-all">
           <p id="password-hint" class="text-gray-400 text-xs">
-            This room is password protected.
+            This room is password protected
           </p>
-          <p class="text-red-400 text-xs hidden" data-error="room-password"></p>
         </div>
       </div>
 

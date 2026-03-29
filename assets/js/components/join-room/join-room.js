@@ -43,6 +43,7 @@ export function initJoinRoom(modal) {
                 showPasswordField(modal);
                 
                 setButtonState(submitBtn, 'idle', { text: 'Enter Password' });
+                notify.error('Please enter password to continue.');
                 modal.classList.remove('pointer-events-none');
 
                 return;

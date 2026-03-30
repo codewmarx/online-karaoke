@@ -10,6 +10,8 @@ import { notify } from '../ui/notification.js';
 
 export function initJoinRoom(modal) {
 
+    let requiresPassword = false;
+
     const input = modal.querySelector('#join-room-code');
     const submitBtn = modal.querySelector('#join-room-submit');
 
@@ -20,18 +22,26 @@ export function initJoinRoom(modal) {
     submitBtn.addEventListener('click', async (e) => {
         console.log('clicked');
         e.preventDefault();
-
         clearErrors();
+        
+        const code = input.value.trim().toUpperCase();
+
+        if (requiresPassword) {
+            const passwordInput = modal.querySelector('#join-password-field');
+            const password = passwordInput?.value.trim();
+            
+            if (!password) {
+                notify.error('Password is required.');
+                return;
+            }
+        }
 
         const result = validateJoinRoom();
-        
         if (!result.valid) {
             console.log("Validation failed", result.errors);
             showErrors(result.errors);
             return;
         }
-        
-        const code = input.value.trim().toUpperCase();
 
         setButtonState(submitBtn, 'joining');
         modal.classList.add('pointer-events-none');
@@ -40,6 +50,7 @@ export function initJoinRoom(modal) {
             const room = await getRoomInfo(code);
 
             if (room.has_password) {
+                let requiresPassword = true;
                 showPasswordField(modal);
                 
                 setButtonState(submitBtn, 'idle', { text: 'Enter Password' });

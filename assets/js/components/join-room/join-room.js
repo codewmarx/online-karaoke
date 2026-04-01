@@ -34,6 +34,10 @@ export function initJoinRoom(modal) {
                 notify.error('Password is required.');
                 return;
             }
+
+            // temporary flash message until we implement password validation
+            notify.success('Joining room...');
+            return;
         }
 
         const result = validateJoinRoom();

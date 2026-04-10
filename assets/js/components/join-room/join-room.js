@@ -32,6 +32,9 @@ export function initJoinRoom(modal) {
             
             if (!password) {
                 notify.error('Password is required.');
+
+                passwordInput.classList.remove('border-gray-300', 'focus:ring-blue-500');
+                passwordInput.classList.add('border-red-500');
                 return;
             }
 

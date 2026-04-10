@@ -54,7 +54,7 @@ export function initJoinRoom(modal) {
             const room = await getRoomInfo(code);
 
             if (room.has_password) {
-                let requiresPassword = true;
+                requiresPassword = true;
                 showPasswordField(modal);
                 
                 setButtonState(submitBtn, 'idle', { text: 'Enter Password' });

@@ -27,7 +27,7 @@ export function initJoinRoom(modal) {
         const code = input.value.trim().toUpperCase();
 
         if (requiresPassword) {
-            const passwordInput = modal.querySelector('#join-password-field');
+            const passwordInput = modal.querySelector('#join-room-password');
             const password = passwordInput?.value.trim();
             
             if (!password) {

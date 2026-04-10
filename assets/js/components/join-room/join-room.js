@@ -58,7 +58,7 @@ export function initJoinRoom(modal) {
                 showPasswordField(modal);
                 
                 setButtonState(submitBtn, 'idle', { text: 'Enter Password' });
-                notify.error('Please enter password to continue.');
+                notify.info('This room is password protected');
                 modal.classList.remove('pointer-events-none');
 
                 return;

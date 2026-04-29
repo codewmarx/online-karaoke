@@ -14,6 +14,19 @@ export function initJoinRoom(modal) {
 
     const input = modal.querySelector('#join-room-code');
     const submitBtn = modal.querySelector('#join-room-submit');
+    
+    const passwordInput = modal.querySelector('#join-room-password');
+    const passwordHint = modal.querySelector('#password-hint');
+
+    if (passwordInput) {
+        passwordInput.addEventListener('input', () => {
+            passwordInput.classList.remove('border-red-500');
+
+            if (passwordHint  && passwordHint.textContent === 'Password is required.') {
+                passwordHint.classList.add('hidden');
+            }
+        });
+    }
 
     if (!input || !submitBtn) return;
 
@@ -27,14 +40,18 @@ export function initJoinRoom(modal) {
         const code = input.value.trim().toUpperCase();
 
         if (requiresPassword) {
-            const passwordInput = modal.querySelector('#join-room-password');
             const password = passwordInput?.value.trim();
-            
-            if (!password) {
-                notify.error('Password is required.');
 
-                passwordInput.classList.remove('border-gray-300', 'focus:ring-blue-500');
-                passwordInput.classList.add('border-red-500');
+            if (!password) {
+                notify.error('Password is required.');          
+                passwordInput.classList.add('border-red-500');          
+
+                if (passwordHint) {
+                    passwordHint.textContent = 'Password is required.';
+                    passwordHint.classList.remove('hidden');
+                    passwordHint.classList.add('text-red-500');
+                }           
+
                 return;
             }
 

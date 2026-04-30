@@ -22,6 +22,9 @@ tailwind.config = {
                 "surface-2": "#161616",
                 element: "#1A1A1A",
 
+                primary: "#f0f0f0",
+                fontColor: "#0a0a0a",
+
                 border: "#1E1E1E",
                 "border-md": "#2A2A2A",         
                 "border-lg": "#3A3A3A",

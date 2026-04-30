@@ -11,11 +11,11 @@ $content = $content ?? '';
     </script>
 </head>
 
-<body class="font-sans antialiased bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col">
+<body class="font-sans antialiased bg-black text-[#C8C8C8] min-h-screen flex flex-col">
     <?php echo $content; ?>
     
     <?php require __DIR__ . '/partials/notification.php' ?>
-    <?php require __DIR__ . '/partials/footer.php' ?>
+    <!-- <?php require __DIR__ . '/partials/footer.php' ?> -->
     <?php echo $scripts ?? ''; ?>
 
     <script>

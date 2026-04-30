@@ -17,20 +17,22 @@ tailwind.config = {
     theme: {
         extend: {
             colors: {
-                primary: "#36e27b",
-                "primary-hover": "#2bc968",
-                "background-light": "#f6f8f7",
-                "background-dark": "#112117",
-                "background-black": "#0b0b0c",
-                "surface-dark": "#1c2e24",
-                "border-dark": "#2a4034",
-                "text-secondary": "#9eb7a8",
-                "border-dark-2": "#232948",
-                "surface-dark-2": "#1a1d2d",
-                "primary-2": "2b4bee",
-                "background-dark-2": "1c2e24",
-                "background-light-2": "f6f6f8",
-            },
+                background: "#000000",
+                surface: "#111111",
+                "surface-2": "#161616",
+                element: "#1A1A1A",
+
+                border: "#1E1E1E",
+                "border-md": "#2A2A2A",         
+                "border-lg": "#3A3A3A",
+
+                text: "#C8C8C8",
+                muted: "#909090",
+                dim: "#666666",
+
+                accent: "#8B7CF8",
+                "accent-hover": "#7A6BE8"
+            },  
             fontFamily: {
                 sans: ["Inter", "system-ui", "sans-serif"],
             },

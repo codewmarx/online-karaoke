@@ -16,6 +16,41 @@
     }
   }
 
-  
+  /* mobile */
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--clr-border);
+
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+
+  transition: max-height 0.3s ease, opacity 0.2s ease;
+}
+
+.mobile-menu.open {
+  max-height: 400px;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* x animation */
+#menuBtn span {
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+#menuBtn.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+#menuBtn.open span:nth-child(2) {
+  opacity: 0;
+}
+
+#menuBtn.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
 
   

@@ -1,6 +1,6 @@
 
-<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur">
-    <div class="max-w-[1152px] max-h-[64px] mx-auto px-6">
+<nav id="navbar" class="fixed max-h-[64px] top-0 left-0 right-0 z-50 bg-black/95 backdrop-blur">
+    <div class="max-w-[1152px] mx-auto px-6">
 
         <div class="flex items-center justify-between h-16 border-b border-border/50 w-auto">        
             <!-- logo -->
@@ -23,7 +23,7 @@
             </button>       
         </div>      
         <!-- mobile menu -->
-        <div id="mobileMenu" class="mobile-menu flex-col border-t border-border py-4">
+        <div id="mobileMenu" class="mobile-menu flex-col border-b border-border bg-black/95 backdrop-blur border-border rounded-xl py-4">
             <a href="#" class="px-6 py-3 text-muted hover:text-white border-b border-border">Home</a>
             <a href="#" class="px-6 py-3 text-muted hover:text-white border-b border-border">How It Works</a>
             <a href="#" class="px-6 py-3 text-muted hover:text-white border-b border-border">Features</a>

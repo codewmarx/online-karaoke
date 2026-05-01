@@ -11,7 +11,7 @@ $content = $content ?? '';
     </script>
 </head>
 
-<body class="font-sans antialiased bg-black text-[#C8C8C8] min-h-screen flex flex-col">
+<body class="font-sans antialiased bg-black text-[#C8C8C8]">
     <?php echo $content; ?>
     
     <?php require __DIR__ . '/partials/notification.php' ?>

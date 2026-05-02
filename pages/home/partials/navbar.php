@@ -10,10 +10,9 @@
             
             <!-- nav links -->
             <div class="hidden sm:flex items-center gap-8">
-                <a href="#" class="text-muted hover:text-white text-sm transition duration-200">Home</a>
-                <a href="#" class="text-muted hover:text-white text-sm transition duration-200">How It Works</a>
                 <a href="#" class="text-muted hover:text-white text-sm transition duration-200">Features</a>
-                <a href="#" class="text-white text-[13px] font-semibold px-4 py-2 bg-element border border-border-md rounded-lg">Login</a>
+                <a href="#" class="text-muted hover:text-white text-sm transition duration-200">How It Works</a>
+                <a href="#" class="text-white text-[13px] font-semibold px-4 py-2 bg-element border border-border-md rounded-lg">Get Started</a>
             </div>      
             <!-- mobile hamburger -->
             <button id="menuBtn" class="sm:hidden flex flex-col gap-[5px] p-2">
@@ -24,11 +23,10 @@
         </div>      
         <!-- mobile menu -->
         <div id="mobileMenu" class="mobile-menu flex-col border-b border-border bg-black/95 backdrop-blur border-border rounded-xl py-4">
-            <a href="#" class="px-6 py-3 text-muted hover:text-white border-b border-border">Home</a>
-            <a href="#" class="px-6 py-3 text-muted hover:text-white border-b border-border">How It Works</a>
             <a href="#" class="px-6 py-3 text-muted hover:text-white border-b border-border">Features</a>
+            <a href="#" class="px-6 py-3 text-muted hover:text-white border-b border-border">How It Works</a>
             <a href="#" class="mx-6 mt-3 py-3 text-center text-white bg-element border border-border-md rounded-lg">
-                Login
+                Get Started
             </a>
         </div>      
 

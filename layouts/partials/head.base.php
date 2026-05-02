@@ -33,7 +33,7 @@ tailwind.config = {
                 muted: "#909090",
                 dim: "#666666",
 
-                accent: "#8B7CF8",
+                accent: "#e6b422",
                 "accent-hover": "#7A6BE8"
             },  
             fontFamily: {

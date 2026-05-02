@@ -6,10 +6,10 @@
         <p class="text-[11px] font-semibold tracking-[2.5px] uppercase text-primary py-2 mb-6">KaraVibe
         </p>
 
-        <h1 class="text-[clamp(36px,7.5vw,72px)] font-extrabold leading-[1.08] tracking-[-1.5px]text-white mb-6">Sing together, even miles apart.
+        <h1 class="text-[clamp(36px,7.5vw,72px)] font-extrabold leading-[1.08] tracking-[-1.5px] text-white mb-6">Sing together, even miles apart.
         </h1>
 
-        <p class="text-[clamp(14px,2.2vw,17px)] text-text-secondary max-w-[500px] mx-auto mb-10 leading-[1.75]">Jump into a room, queue your song, and take turns like you're in the same space.
+        <p class="text-[clamp(15px,2.2vw,17px)] text-text-secondary max-w-[500px] mx-auto mb-10 leading-[1.75]">Jump into a room, queue your song, and take turns like you're in the same space.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">

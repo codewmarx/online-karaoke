@@ -3,7 +3,7 @@
 
     <div class="w-full max-w-[700px] mx-auto px-6">
 
-        <p class="text-[11px] font-semibold tracking-[2.5px] uppercase text-primary py-2 mb-6">KaraVibe
+        <p class="text-[11px] font-semibold tracking-[2.5px] uppercase text-primary py-2 mb-6">Tara at mag relapse?
         </p>
 
         <h1 class="text-[clamp(36px,7.5vw,72px)] font-extrabold leading-[1.08] tracking-[-1.5px] text-white mb-6">Sing together, even miles apart.

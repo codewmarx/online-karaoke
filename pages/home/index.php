@@ -20,6 +20,7 @@
   require_once __DIR__ . '/partials/NavBar.php';
   require_once __DIR__ . '/partials/Hero.php';
   require_once __DIR__ . '/partials/Features.php';
+  require_once __DIR__ . '/partials/HowItWorks.php';
 
   require_once BASE_PATH . '/components/modals/CreateRoomModal.php';
   require_once BASE_PATH . '/components/modals/JoinRoomModal.php';

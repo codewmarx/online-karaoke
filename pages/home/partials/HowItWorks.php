@@ -26,7 +26,7 @@
                         <div class="w-8 h-8 shrink-0 flex items-center justify-center rounded-full bg-surface border border-white/10 text-accent text-sm font-bold">1</div>
                         <p class="text-white font-medium">Create or Join</p>
                     </div>
-                        <p class="text-sm text-muted/70 leading-relaxed sm:pl-12">Start a room instantly or enter a 6-digit code to join your friends.</p>
+                        <p class="text-sm text-muted/70 leading-relaxed sm:pl-12">Start by creating a room or enter a 6-digit code to join your friends.</p>
                 </div>
 
                 <div class="flex flex-col gap-3 relative z-10">
@@ -40,7 +40,7 @@
                 <div class="flex flex-col gap-3 relative z-10">
                     <div class="flex items-center gap-4">
                         <div class="w-8 h-8 shrink-0 flex items-center justify-center rounded-full bg-surface border border-white/10 text-accent text-sm font-bold">3</div>
-                        <p class="text-white font-medium">Sing Together</p>
+                        <p class="text-white font-medium">Sing in Perfect Sync</p>
                     </div>
                     <p class="text-sm text-muted/70 leading-relaxed sm:pl-12">Lyrics and playback stay perfectly synced for all participants.</p>
                 </div>
@@ -50,7 +50,7 @@
                         <div class="w-8 h-8 shrink-0 flex items-center justify-center rounded-full bg-surface border border-white/10 text-accent text-sm font-bold">4</div>
                         <p class="text-white font-medium">Enjoy the moment</p>
                     </div>
-                    <p class="text-sm text-muted/70 leading-relaxed sm:pl-12">Sing, laugh, and vibe together no matter where you are.</p>
+                    <p class="text-sm text-muted/70 leading-relaxed sm:pl-12">Cheer each other on, take turns, and enjoy the moment.</p>
                 </div>
 
             </div>

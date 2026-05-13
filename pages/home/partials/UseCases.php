@@ -28,8 +28,8 @@
                     <div class="flex-1">
                         <div class="flex items-center gap-3 mb-6">
                             <div class="w-1.5 h-1.5 rounded-full bg-accent"></div>
-                            <span class="text-[10px] uppercase tracking-[2px] text-white/40 font-semibold">Late Nights</span>
-                        </div>
+                            <span class="text-[10px] uppercase tracking-[2px] text-white/40 font-semibold">10pm Relapse</span>
+                        </div> 
                         <h3 class="text-white text-2xl lg:text-3xl font-semibold tracking-tight mb-3">
                             Late-Night Relapse
                         </h3>

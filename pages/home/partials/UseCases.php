@@ -34,13 +34,13 @@
                             Late-Night Relapse
                         </h3>
                         <p class="text-sm text-muted/65 leading-relaxed group-hover:text-muted/80 transition-colors duration-300">
-                            Queue emotional classics at 10pm and sing like nobody's listening.
+                            Queue your favorite relapse songs at 10pm and sing like nobody's listening.
                         </p>
 
                         <div class="mt-auto pt-6 lg:pt-8">
                             <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border-white/5 opacity-50 group-hover:opacity-90 transition-opacity duration-300">
                                 <div class="w-1.5 h-1.5 rounded-full bg-gray-500/80"></div>
-                                <span class="text-[10px] text-white/50 tracking-widest font-medium">Hindi ka nanaman naka-move on</span>
+                                <span class="text-[10px] text-white/50 tracking-widest font-medium">Hindi Ka Nanaman Naka-Move On</span>
                             </div>
                         </div>
                     </div>
@@ -115,17 +115,54 @@
                 </div>
             </div>
 
-            <div class="group md:col-span-7 rounded-[28px] border border-white/5 bg-white/[0.02] p-8 lg:p-10 transition-all duration-500 hover:border-accent/20 hover:bg-white/[0.03] hover:-translate-y-[2px]">
-                <div class="flex items-center gap-3 mb-6">
-                    <div class="w-1.5 h-1.5 rounded-full bg-accent"></div>
-                    <span class="text-[10px] uppercase tracking-[2px] text-white/40 font-semibold">Family</span>
-                </div>
-                <h3 class="text-white text-xl sm:text-2xl font-semibold tracking-tight mb-3">
-                    Family Weekends
-                </h3>
-                <p class="text-sm text-muted/65 leading-relaxed group-hover:text-muted/80 transition-colors duration-300">
-                    Turn ordinary Sundays into high-energy sing-along moments everyone can enjoy together.
-                </p>
+            <div class="group md:col-span-7 relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.025] p-8 lg:p-10 transition-all duration-500 hover:border-accent/20 hover:bg-white/[0.035] hover:-translate-y-[2px]">
+                <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-10">
+                    <div class="flex-1">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-1.5 h-1.5 rounded-full bg-accent"></div>
+                            <span class="text-[10px] uppercase tracking-[2px] text-white/40 font-semibold">Family</span>
+                        </div>
+                        <h3 class="text-white text-xl sm:text-2xl font-semibold tracking-tight mb-3">
+                            Family Weekends
+                        </h3>
+                        <p class="text-sm text-muted/65 leading-relaxed group-hover:text-muted/80 transition-colors duration-300">
+                            Because the best family nights usually start with someone singing first.
+                        </p>
+
+                        <div class="mt-auto pt-6 lg:pt-8">
+                            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/[0.05] border-white/5 opacity-50 group-hover:opacity-90 transition-opacity duration-300">
+                                <div class="w-1.5 h-1.5 rounded-full bg-gray-500/80"></div>
+                                <span class="text-[10px] text-white/50 tracking-widest font-medium">Make Time With Your Family</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hidden lg:flex flex-col gap-3 w-52 shrink-0 opacity-50 group-hover:opacity-100 group-hover:translate-y-[-8px] transition-all duration-700">
+                        <div class="flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[0.025] p-3">
+                            <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white/40 shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 4h12a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2zM9 20h6" />
+                                </svg>
+                            </div>
+                            <div class="flex flex-col min-w-0">
+                                <span class="text-[10px] text-white/85 truncate">Smart TV</span>
+                                <span class="text-[10px] text-accent/65">Connected</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[0.04] p-3">
+                            <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white/40 shrink-0">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                                </svg>
+                            </div>
+                            <div class="flex flex-col min-w-0">
+                                <span class="text-[11px] text-white/85 truncate">4 Wireless Mics</span>
+                                <span class="text-[10px] text-white/35">Paired & Ready</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>  
             </div>
 
         </div>

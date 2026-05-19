@@ -24,7 +24,7 @@ class RoomRepository
     {
         $response = supabaseRequest(
             'GET',
-            '/rest/v1/rooms?room_code=eq.' . urlencode($roomCode) . '&select=room_code,room_password',
+            '/rest/v1/rooms?room_code=eq.' . urlencode($roomCode) . '&select=room_code,room_password'
         );
 
         if ($response['status'] >= 400 || empty($response['data'])) {
@@ -34,5 +34,3 @@ class RoomRepository
         return $response['data'][0];
     }
 }
-
-?>

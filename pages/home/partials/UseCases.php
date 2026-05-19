@@ -15,7 +15,7 @@
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-4">
 
             <div class="group md:col-span-7 relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.025] p-8 lg:p-10 transition-all duration-500 hover:bg-white/[0.035] hover:border-accent/20">
 
@@ -47,21 +47,21 @@
 
                     <div class="hidden lg:flex flex-col gap-3 w-52 shrink-0 opacity-50 group-hover:opacity-100 group-hover:translate-x-[-8px] transition-all duration-700">
                         <div class="flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[0.04] p-3">
-                            <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white/35 text-sm shrink-0">♪</div>
+                            <img src="<?= BASE_URL ?>/assets/img/about-you-icon.jpg" alt="About You" class="w-8 h-8 rounded-lg object-cover shrink-0" />
                             <div class="flex flex-col min-w-0">
                                 <span class="text-[11px] text-white/85 truncate">About You</span>
                                 <span class="text-[10px] text-white/35">The 1975</span>
                             </div>
                         </div>
                         <div class="flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[0.04] p-3">
-                            <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white/35 text-sm shrink-0">♪</div>
+                            <img src="<?= BASE_URL ?>/assets/img/multo-icon.jpg" alt="Multo" class="w-8 h-8 rounded-lg object-cover shrink-0" />
                             <div class="flex flex-col min-w-0">
                                 <span class="text-[11px] text-white/85 truncate">Multo</span>
                                 <span class="text-[10px] text-white/35">Cup of Joe</span>
                             </div>
                         </div>
                         <div class="flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[0.04] p-3">
-                            <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white/35 text-sm shrink-0">♪</div>
+                            <img src="<?= BASE_URL ?>/assets/img/all-too-well-icon.jpg" alt="All Too Well" class="w-8 h-8 rounded-lg object-cover shrink-0" />
                             <div class="flex flex-col min-w-0">
                                 <span class="text-[11px] text-white/85 truncate">All Too Well</span>
                                 <span class="text-[10px] text-white/35">Taylor Swift</span>
@@ -105,7 +105,7 @@
                 </p>
 
                 <div class="mt-auto pt-6 lg:pt-8">
-                    <div class="inline-flex items-center rounded-full gap-2 px-3 py-1.5 rounde-full bg-white/[0.03] border-white/5 opacity-50 group-hover:opacity-90 transition-opacity duration-300">
+                    <div class="inline-flex items-center rounded-full gap-2 px-3 py-1.5 rounded-full bg-white/[0.03] border-white/5 opacity-50 group-hover:opacity-90 transition-opacity duration-300">
                         <div class="flex -space-x-1">
                             <div class="w-2.5 h-2.5 rounded-full bg-white/20"></div>
                             <div class="w-2.5 h-2.5 rounded-full bg-white/10 border border-[#111]"></div>
@@ -137,27 +137,27 @@
                         </div>
                     </div>
 
-                    <div class="hidden lg:flex flex-col gap-3 w-52 shrink-0 opacity-50 group-hover:opacity-100 group-hover:translate-y-[-8px] transition-all duration-700">
+                    <div class="hidden lg:flex flex-col gap-3 w-52 shrink-0 opacity-50 group-hover:opacity-100 group-hover:translate-y-[-6px] transition-all duration-700">
                         <div class="flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[0.025] p-3">
                             <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white/40 shrink-0">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 4h12a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2zM9 20h6" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                                 </svg>
                             </div>
                             <div class="flex flex-col min-w-0">
-                                <span class="text-[10px] text-white/85 truncate">Smart TV</span>
-                                <span class="text-[10px] text-accent/65">Connected</span>
+                                <span class="text-[11px] text-accent/55 truncate">Familiar Voices</span>
+                                <span class="text-[10px] text-white/35">Songs everyone knows</span>
                             </div>
                         </div>
                         <div class="flex items-center gap-3 rounded-2xl border border-white/5 bg-white/[0.04] p-3">
                             <div class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-white/40 shrink-0">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                                 </svg>
                             </div>
-                            <div class="flex flex-col min-w-0">
-                                <span class="text-[11px] text-white/85 truncate">4 Wireless Mics</span>
-                                <span class="text-[10px] text-white/35">Paired & Ready</span>
+                            <div class="flex flex-col min-w-0 group-hover:text-white/90 transition-colors duration-300">
+                                <span class="text-[11px] text-accent/55 truncate">Together Again</span>
+                                <span class="text-[10px] text-white/35">One room, one playlist</span>
                             </div>
                         </div>
                     </div>

@@ -1,5 +1,5 @@
 
-<section class="mx-4 mt-12 py-16 lg:py-24">
+<section class="mx-4 mt-16 py-12 lg:py-20">
 
     <div class="max-w-6xl mx-auto px-6">
 

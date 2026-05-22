@@ -22,7 +22,7 @@
                         Tom queued 'The Smiths' and just left it at that.</p>
                     <div class="border-t border-white/5 pt-4">
                         <span class="text-xs font-medium text-white/80 block">Tom Hansen</span>
-                        <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Solo Session • 500 Days of Summer</span>
+                        <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Solo Session • Certified Overthinker</span>
                     </div>
                 </div>
             </div>

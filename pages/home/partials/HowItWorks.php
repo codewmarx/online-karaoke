@@ -1,5 +1,5 @@
 
-<section class="mx-4 rounded-2xl border border-white/10 py-16 lg:py-20 mt-12 bg-black/50">
+<section class="mx-4 rounded-2xl border border-white/10 py-16 lg:py-20 mt-24 bg-black/50">
 
     <div class="max-w-6xl mx-auto px-6">
         

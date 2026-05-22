@@ -19,7 +19,7 @@
                     <div class="text-accent/15 text-5xl font-serif leading-none mb-4">"</div>
                     <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal mb-3">I love her smile, I love her hair, I love her teeth. I love this heart-shaped birthmark she has on her neck.</p>
                     <p class="text-xs sm:text-sm text-muted/50 italic mb-6">
-                        Lobby is locked, the dark interface matches the room, and 'The Smiths' is set to loop indefinitely.</p>
+                        Tom queued 'The Smiths' and just left it at that.</p>
                     <div class="border-t border-white/5 pt-4">
                         <span class="text-xs font-medium text-white/80 block">Tom Hansen</span>
                         <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Solo Session • 500 Days of Summer</span>

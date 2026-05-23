@@ -1,13 +1,14 @@
 
-<section class="mx-4 mt-24 py-16 lg:py-28 border-t border-white/5">
+<section class="mx-4 mt-24 py-24 lg:py-28 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 sm:px-8">
 
-        <div class="text-center max-w-[540px] mx-auto mb-20 lg:mb-28">
-            <p class="text-[11px] font-semibold tracking-[3px] uppercase text-accent mb-4">The Room Index</p>
-            <h2 class="text-3xl sm:text-4xl font-semibold text-white tracking-tight leading-[1.1]">Built for every phase of the night.</h2>
-            <p class="text-muted/60 text-base sm:text-sm mt-4 leading-relaxed">
-                From hyper-isolated solo loops to high-volume family living rooms, our synchronized player accommodates every kind of session.
-            </p>
+        <div class="text-center max-w-[620px] mx-auto mb-20 lg:mb-28">
+            <p class="text-[11px] font-semibold uppercase tracking-[3px] text-accent mb-4">
+                Room Archetypes</p>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight leading-[1.1] text-white">
+                Same energy, different frequencies.</h2>
+            <p class="text-muted/60 text-sm sm:text-base mt-4 leading-relaxed max-w-[520px] mx-auto">
+                Some rooms are for moving on. Some are for staying a little longer than you should.</p>
         </div>
 
         <div class="flex flex-col gap-20 lg:gap-32">

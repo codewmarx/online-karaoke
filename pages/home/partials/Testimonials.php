@@ -8,7 +8,7 @@
             <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight leading-[1.1] text-white">
                 Same energy, different frequencies.</h2>
             <p class="text-muted/60 text-sm sm:text-base mt-4 leading-relaxed max-w-[520px] mx-auto">
-                Some rooms are for moving on. Some are for staying a little longer than you should.</p>
+                Some rooms help you move on. Some hold you there a little longer. Some remind you that you aren’t alone.</p>
         </div>
 
         <div class="flex flex-col gap-20 lg:gap-32">

@@ -29,19 +29,20 @@
 
             <div class="group flex flex-col md:flex-row-reverse items-center gap-8 md:gap-16">
                 <div class="w-ful md:w-[42%] aspect-[4/5] rounded-2xl overflow-hidden shrink-0 relative bg-white/5">
-                    <img src="<?= BASE_URL ?>/assets/img/tom-hansen.jpg" alt="Noah Calhoun" class="object-cover w-full h-full grayscale opacity-70 group-hover:grayscale-0 hover:opacity-100 group-hover:scale-[1.03] group-hover:opacity-100 transition-all duration-700 ease-in-out"/>
+                    <img src="<?= BASE_URL ?>/assets/img/noah-calhoun.jpg" alt="Noah Calhoun" class="object-cover w-full h-full grayscale opacity-70 group-hover:grayscale-0 hover:opacity-100 group-hover:scale-[1.03] group-hover:opacity-80 transition-all duration-700 ease-in-out"/>
                 </div>
                 <div class="w-full">
                     <div class="text-accent/15 text-5xl font-serif leading-none mb-4">"</div>
                     <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal mb-3">I wrote you 365 letters. I wrote you everyday for a year. It wasn't over, it still isn't over.</p>
                     <p class="text-xs sm:text-sm text-muted/50 italic mb-6">
-                        Utilizing maximum mic gain and heavy low-latency reverb in an empty 3:00 AM lobby.</p>
+                        Queued 'The Man Who Can't Be Moved' on repeat for the next 365 days.</p>
                     <div class="border-t border-white/5 pt-4">
                         <span class="text-xs font-medium text-white/80 block">Noah Calhoun</span>
-                        <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Unwavering Yearning • The Notebook</span>
+                        <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Patron Saint of Waiting • Since 1940</span>
                     </div>
                 </div>
             </div>
+
         </div>
 
     </div>

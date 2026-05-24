@@ -50,12 +50,12 @@
                 </div>  
                 <div class="w-full">
                     <div class="text-accent/15 text-5xl font-serif leading-none mb-4">"</div>
-                    <p class="text-base sm:text-lg text-white/90 max-w-[32ch] sm:max-w-lg leading-relaxed font-normal mb-3">It started as Sunday background noise. Then one song later, you realize you wouldn’t trade this loud, off-key living room for anything.</p>
+                    <p class="text-base sm:text-lg text-white/90 max-w-[32ch] sm:max-w-lg leading-relaxed font-normal mb-3">It started as Sunday background noise. Then one classic song later, you look around and realize you wouldn’t trade this fleeting, imperfect backyard view for anything.</p>
                     <p class="text-xs sm:text-sm text-muted/50 italic mb-6">
                         Some nights don’t need planning, just presence, noise, and the people who make it special.</p>
                     <div class="border-t border-white/5 pt-4">
-                        <span class="text-xs font-medium text-white/80 block">The Sunday Living Room</span>
-                        <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Family Bonding</span>
+                        <span class="text-xs font-medium text-white/80 block">The Sunday Patio</span>
+                        <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Warm Presence</span>
                     </div>
                 </div>
             </div>

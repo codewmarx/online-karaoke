@@ -44,6 +44,22 @@
                 </div>
             </div>
 
+            <div class="group flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                <div class="w-full md:w-[42%] aspect-[4/5] rounded-2xl overflow-hidden relative shrink-0 bg-white/5">
+                    <img src="<?= BASE_URL ?>/assets/img/friends.jpg" alt="Tom Hansen" class="object-cover w-full h-full grayscale opacity-70 group-hover:grayscale-0 hover:opacity-100 group-hover:scale-[1.03] group-hover:opacity-100 transition-all duration-700 ease-in-out"/>
+                </div>  
+                <div class="w-full">
+                    <div class="text-accent/15 text-5xl font-serif leading-none mb-4">"</div>
+                    <p class="text-base sm:text-lg text-white/90 max-w-[32ch] sm:max-w-lg leading-relaxed font-normal mb-3">9 pm catch-up lang dapat. Then 'Beer' played, someone brought drinks, and suddenly the group agreed sleep is optional tonight.</p>
+                    <p class="text-xs sm:text-sm text-muted/50 italic mb-6">
+                        Somewhere between drinks, the room stopped belonging to anyone.</p>
+                    <div class="border-t border-white/5 pt-4">
+                        <span class="text-xs font-medium text-white/80 block">The Midnight Group Chat</span>
+                        <span class="text-[10px] uppercase tracking-wider text-accent/70 mt-0.5 block">Barkada Moments • Unplanned Overtime</span>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
     </div>

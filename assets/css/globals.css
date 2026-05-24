@@ -65,17 +65,6 @@
   padding-right: 24px;
 }
 
-.dotBackground {
-  max-height: 1152px;
-  background:
-    radial-gradient(rgba(255,255,255, .028) 1px, transparent 0),
-    #ffffff05;
-  background-size: 14px 14px, auto;
-  border-radius: 16px;
-  background-position: 0 0;
-  margin-left: 16px;
-  margin-right: 16px;
-}
 
 .subtleTitle {
   color: var(--text-muted);

@@ -50,7 +50,7 @@
                         <div class="w-8 h-8 shrink-0 flex items-center justify-center rounded-full bg-surface border border-white/10 text-accent text-sm font-bold">4</div>
                         <p class="text-white font-medium">Enjoy the moment</p>
                     </div>
-                    <p class="text-sm text-muted/70 leading-relaxed sm:pl-12">Cheer each other on, take turns, and enjoy the moment.</p>
+                    <p class="text-sm text-muted/70 leading-relaxed sm:pl-12">Cheer, chat each other on, take turns, and enjoy the moment.</p>
                 </div>
 
             </div>

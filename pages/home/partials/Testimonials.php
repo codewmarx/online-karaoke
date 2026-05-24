@@ -1,4 +1,4 @@
-<section class="mx-4 mt-24 py-16 lg:py-20 border-t border-white/5">
+<section class="mx-4 mt-24 py-24 lg:py-24 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 sm:px-8">
 
         <div class="text-center max-w-[540px] mx-auto mb-16 lg:mb-20">
@@ -40,7 +40,7 @@
                     <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal mb-3">
                         "I wrote you 365 letters. I wrote you everyday for a year. It wasn't over, it still isn't over."
                     </p>
-                    <p class="text-xs sm:text-sm text-muted/50 italic mb-6">
+                    <p class="text-xs sm:text-sm text-muted/50 max-w-[38ch] sm:max-w-lg italic mb-6">
                         Queued 'The Man Who Can't Be Moved' on repeat for the next 365 days.
                     </p>
                     <div class="border-t border-white/5 pt-4">
@@ -56,10 +56,10 @@
                 </div>
                 <div class="w-full">
                     <div class="text-accent/15 text-5xl font-serif leading-none mb-4">"</div>
-                    <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal mb-3">
-                        "It started as Sunday background noise. Then one classic song later, you realize this imperfect backyard moment is exactly what you needed."
+                    <p class="text-base sm:text-lg text-white/90  leading-relaxed font-normal mb-3">
+                        "It started as Sunday background noise. Then one classic song later, you look around and realize you wouldn’t trade this fleeting, imperfect backyard view for anything."
                     </p>
-                    <p class="text-xs sm:text-sm text-muted/50 italic mb-6">
+                    <p class="text-xs sm:text-sm text-muted/50 max-w-[40ch] sm:max-w-lg italic mb-6">
                         Some nights don't need planning, just presence and the people who make it special.
                     </p>
                     <div class="border-t border-white/5 pt-4">
@@ -78,7 +78,7 @@
                     <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal mb-3">
                         "9 pm catch-up lang dapat. Then 'Beer' played, someone brought drinks, and suddenly sleep is optional tonight."
                     </p>
-                    <p class="text-xs sm:text-sm text-muted/50 italic mb-6">
+                    <p class="text-xs sm:text-sm text-muted/50 max-w-[38ch] sm:max-w-lg italic mb-6">
                         Somewhere between drinks, the room stopped belonging to anyone.
                     </p>
                     <div class="border-t border-white/5 pt-4">

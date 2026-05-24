@@ -34,7 +34,7 @@
                 </div>
                 <div class="w-full">
                     <div class="text-accent/15 text-5xl font-serif leading-none mb-4">"</div>
-                    <p class="text-base sm:text-lg text-white/90 leading-relaxed font-normal mb-3">I wrote you 365 letters. I wrote you everyday for a year. It wasn't over, it still isn't over.</p>
+                    <p class="text-base sm:text-lg text-white/90 max-w-[27ch] sm:max-w-lg leading-relaxed font-normal mb-3">I wrote you 365 letters. I wrote you everyday for a year. It wasn't over, it still isn't over.</p>
                     <p class="text-xs sm:text-sm text-muted/50 max-w-[42ch] sm:max-w-lg leading-relaxed italic mb-6">
                         Queued 'The Man Who Can't Be Moved' on repeat for the next 365 days.</p>
                     <div class="border-t border-white/5 pt-4">

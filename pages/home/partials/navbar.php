@@ -10,8 +10,8 @@
             
             <!-- nav links -->
             <div class="hidden sm:flex items-center gap-8">
-                <a href="#" class="text-muted hover:text-white text-sm transition duration-200">Features</a>
-                <a href="#" class="text-muted hover:text-white text-sm transition duration-200">How It Works</a>
+                <a href="#features" class="text-muted hover:text-white text-sm transition duration-200">Features</a>
+                <a href="#howitworks" class="text-muted hover:text-white text-sm transition duration-200">How It Works</a>
                 <a href="#" class="text-white text-[13px] font-semibold px-4 py-2 bg-element border border-border-md rounded-lg">Get Started</a>
             </div>      
             <!-- mobile hamburger -->

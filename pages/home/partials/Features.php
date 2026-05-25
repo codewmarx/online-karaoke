@@ -13,8 +13,8 @@
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
 
-            <div class="relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.02] p-8 lg:p-9 transition-all duration-500 hover:border-accent/20 hover:bg-white/[0.03]">
-                <div class="w-10 h-10 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-colors duration-300">
+            <div class="group relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.02] p-8 lg:p-9 transition-all duration-500 hover:border-accent/20 hover:bg-white/[0.03]">
+                <div class="w-11 h-11 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-all duration-500 ease-in-out group-hover:scale-[1.08]">
                     <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
                         <circle cx="9" cy="7" r="4"/>
@@ -29,7 +29,7 @@
             </div>
 
             <div class="group relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.02] p-8 lg:p-9 transition-all duration-500 hover:border-accent/20 hover:bg-white/[0.03]">
-                <div class="w-10 h-10 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-colors duration-300">
+                <div class="w-11 h-11 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-all duration-500 ease-in-out group-hover:scale-[1.08]">
                     <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 18V5l12-2v13"/>
                         <circle cx="6" cy="18" r="3"/>
@@ -43,7 +43,7 @@
             </div>
 
             <div class="group relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.02] p-8 lg:p-9 transition-all duration-500 hover:border-accent/20 hover:bg-white/[0.03]">
-                <div class="w-10 h-10 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-colors duration-300">
+                <div class="w-11 h-11 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-all duration-500 ease-in-out group-hover:scale-[1.08]">
                     <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h7l-1 8 10-12h-7z"/>
                     </svg>
@@ -55,7 +55,7 @@
             </div>
 
             <div class="group relative overflow-hidden rounded-[28px] border border-white/5 bg-white/[0.02] p-8 lg:p-9 transition-all duration-500 hover:border-accent/20 hover:bg-white/[0.03]">
-                <div class="w-10 h-10 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-colors duration-300">
+                <div class="w-11 h-11 rounded-2xl bg-white/5 flex items-center justify-center mb-6 transition-all duration-500 ease-in-out group-hover:scale-[1.08]">
                     <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                     </svg>

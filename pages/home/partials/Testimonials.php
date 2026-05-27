@@ -1,4 +1,4 @@
-<section class="mx-4 mt-24 py-24 lg:py-24 border-t border-white/5">
+<section class="mx-4 mt-14 py-24 lg:py-24 border-t border-white/5">
     <div class="max-w-5xl mx-auto px-6 sm:px-8">
 
         <div class="text-center max-w-[540px] mx-auto mb-16 lg:mb-20">

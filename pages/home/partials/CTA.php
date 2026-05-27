@@ -1,6 +1,6 @@
 <section id="cta" class="mx-4 mt-12 py-24 lg:py-32 border-t border-white/5 flex flex-col items-center text-center relative overflow-hidden">
     
-    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] h-[280px] bg-accent/5 blur-[100px] rounded-full pointer-events-none"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-accent/5 blur-[100px] rounded-full pointer-events-none"></div>
 
     <div class="max-w-3xl mx-auto flex flex-col items-center relative z-10">
         

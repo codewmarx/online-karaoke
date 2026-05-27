@@ -13,12 +13,12 @@
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
-            <a href="" class="w-full sm:w-auto px-7 py-[13px] text-sm font-semibold bg-primary hover:bg-primary-hover text-fontColor rounded-md transition">
+            <button id="open-create-room" type="button" class="w-full sm:w-auto px-7 py-[13px] text-sm font-semibold bg-primary hover:bg-primary-hover text-fontColor rounded-md transition">
                 Create a Room
-            </a>
-            <a href="" class="w-full sm:w-auto px-7 py-[13px] text-sm font-semibold border border-border-md text-text-secondary hover:text-white hover:bg-element rounded-md transition">
+            </button>
+            <button id="open-join-room" type="button" class="w-full sm:w-auto px-7 py-[13px] text-sm font-semibold border border-border-md text-text-secondary hover:text-white hover:bg-element rounded-md transition">
                 Join a Room
-            </a>
+            </button>
         </div>
 
         <div class="grid grid-cols-3 overflow-hidden bg-surface-dark max-w-[780px] mx-auto">

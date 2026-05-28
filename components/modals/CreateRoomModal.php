@@ -1,6 +1,6 @@
 <div id="create-room-modal" class="create-room-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
     <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
-    <div class="relative w-full max-w-[420px] rounded-[14px] border border-white/5 bg-[#0a0a0a] shadow-2xl overflow-hidden">
+    <div class="relative w-full max-w-[410px] rounded-[14px] border border-white/5 bg-[#0a0a0a] shadow-2xl overflow-hidden">
 
         <div class="flex items-center justify-between px-8 pt-8 pb-6">
             <div>
@@ -12,17 +12,17 @@
             </button>
         </div>
 
-        <div class="px-8 pb-8 flex flex-col gap-6">
+        <div class="px-4 pb-4 flex flex-col gap-4">
             <div class="flex flex-col gap-2">
-                <label for="room-name" class="text-sm font-medium text-white">Room Name</label>
-                <input id="room-name" type="text" placeholder="ex. Relapse Room" class="w-full px-3 py-2 rounded-lg bg-white/5 border border-white/10 placeholder:text-muted/40 text-white text-sm outline-hidden focus:border-white/10 transition-colors"/>
+                <label for="room-name" class="text-sm font-light text-white/80">Room Name</label>
+                <input id="room-name" type="text" placeholder="ex. Relapse Room" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-sm outline-hidden focus:border-white/10 transition-colors"/>
                 <div class="text-red-400 text-xs hidden" data-error="room-name"></div>
             </div>
 
             <details class="group rounded-lg border border-white/5 bg-white/[0.02] overflow-hidden">
                 <summary class="flex items-center justify-between px-3 py-1.5 cursor-pointer hover:bg-white/[0.03] transition-colors">
-                    <span class="text-[13px] font-light text-white/70">Advanced options</span>
-                    <span class="material-symbols-outlined text-white/30 transition-transform group-open:rotate-180">expand_more</span>
+                    <span class="text-[12px] font-light text-white/60">Advanced options</span>
+                    <span class="material-symbols-outlined font-light text-white/30 transition-transform group-open:rotate-180">expand_more</span>
                 </summary>
                 <div class="p-4 pt-4 border-t border-white/5 flex flex-col gap-5">
                     <div class="flex flex-col gap-1.5">
@@ -55,7 +55,7 @@
         <div class="flex items-center justify-end gap-3 px-8 py-6 border-t border-white/5">
             <button class="modal-cancel px-5 py-2.5 rounded-xl text-sm font-medium text-muted/60 hover:text-white hover:bg-white/5 transition-colors">Cancel</button>
             <button id="create-room-submit" type="submit" class="px-8 py-2.5 rounded-xl text-sm font-light bg-black text-white hover:bg-black/60 transition-colors flex items-center gap-2">
-                <span class="btn-spinner hidden w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin"></span>
+                <span class="btn-spinner hidden w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></span>
                 <span class="btn-text">Create Room</span>
             </button>
         </div>

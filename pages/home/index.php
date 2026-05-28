@@ -24,6 +24,7 @@
   require_once __DIR__ . '/partials/UseCases.php';
   require_once __DIR__ . '/partials/Testimonials.php';
   require_once __DIR__ . '/partials/CTA.php';
+  require_once __DIR__ . '/partials/Footer.php';
 
   require_once BASE_PATH . '/components/modals/CreateRoomModal.php';
   require_once BASE_PATH . '/components/modals/JoinRoomModal.php';

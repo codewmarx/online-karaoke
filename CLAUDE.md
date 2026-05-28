@@ -1,219 +1,246 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code when working with code in this repository.
+This file defines the operating rules for Claude Code in this repository.  
+It is an execution guide, not documentation.
 
-## Project Overview
+---
 
-KaraVibe is a PHP-based real-time online karaoke web app. Users create or join rooms with a 6-digit code, queue songs, and sing together with synchronized lyrics and playback.
+## 1. Project Context
 
-## Tech Stack
+KaraVibe is a PHP-based real-time online karaoke web application.
 
-- **Backend:** PHP 8.3, Composer (PSR-4 autoloading)
-- **Database/API:** Supabase (REST API only — no direct DB connection)
-- **Frontend:** Vanilla JS (ES Modules, no bundler), Tailwind CSS (CDN)
-- **Local Dev:** Laragon (`http://localhost/online-karaoke`)
-- **Environment:** `.env` via `vlucas/phpdotenv`
+Users:
+- create or join rooms via 6-character codes
+- queue songs and interact in shared sessions
+- experience synchronized playback and room-based interactions
 
-## Architecture
+### Tech Stack
+- Backend: PHP 8.3 (PSR-4 autoloading via Composer)
+- Database/API: Supabase (REST API only, no direct DB access)
+- Frontend: Vanilla JS (ES Modules, no bundler)
+- Styling: Tailwind CSS (CDN)
+- Local Dev: Laragon
+- Environment: `.env` via `vlucas/phpdotenv`
 
-### Routing
+---
 
-`index.php` + `.htaccess` handles all routing:
-- `/` → `pages/home/index.php` (landing page)
+## 2. Architecture Rules
+
+### 2.1 Routing
+- `/` → `pages/home/index.php`
 - `/room/[CODE]` → `app/Controllers/RoomController.php` → `pages/room/compose.php`
 
-### Directory Structure
+---
 
-```
-index.php                        Entry point, bootstraps routing
-.htaccess                        URL rewrite rules
+### 2.2 Layered Architecture (Strict)
 
-config/
-  bootstrap.php                  Session start, Composer autoload, dotenv load
-  app.php                        App constants (BASE_PATH), $serverFlash for JS
-  supabase.php                   supabaseRequest() helper function
-  auth.php                       requireIdentity() — session-based identity check
-  response.php                   jsonResponse() and handleError() helpers
-  validator.php                  requireString(), requireBoolean(), validateRoomCode(), etc.
-  error-handler.php              Global error handler
+All backend logic must follow:
 
-helpers/
-  rate-limit.php                 enforceRoomCreationCooldown(), markRoomCreated()
-  room-code.php                  generateRoomCode()
+Controller → Service → Repository → Supabase
+
+#### Controllers
+- Located in `app/Controllers/`
+- Handle routing + page composition only
+- Must NOT contain business logic or API calls
+
+#### Services
+- Located in `app/Services/`
+- Handle business logic and orchestration
+
+#### Repositories
+- Located in `app/Repositories/`
+- Handle Supabase REST API interactions only
+
+---
+
+### 2.3 Directory Structure (Enforced)
+
+
+api/<domain>/<feature>.php API endpoints grouped by domain
 
 app/
-  Controllers/RoomController.php Handles /room/[CODE] routing, loads room page
-  Services/RoomService.php       Business logic — getRoomInfo(), etc.
-  Repositories/RoomRepository.php Supabase data access layer for rooms
+Controllers/
+Services/
+Repositories/
 
-api/
-  rooms/create-room.php          POST — create a room
-  rooms/room-info.php            GET  — fetch room by code
+pages/<section>/ Page composition only
 
-pages/
-  home/
-    index.php                    Home page composition
-    partials/                    NavBar, Hero, Features, HowItWorks,
-                                 UseCases, Testimonials, CTA, Footer
-  room/
-    index.php                    Room page entry
-    compose.php                  Room page composition
-    sections/                    header, player, queue, chats,
-                                 participants, mobile-tabs
+assets/js/components/<feature>/ Feature-based frontend modules
+assets/js/services/ API clients only
+components/modals/ PHP-rendered UI components
 
-components/
-  modals/                        CreateRoomModal.php, JoinRoomModal.php,
-                                 EnterUsernameModal.php
 
-layouts/
-  RootLayout.php                 Main HTML shell (head, body wrapper)
-  FullscreenLayout.php           Fullscreen layout for room page
-  partials/
-    head.php                     Page-specific <head> (title, scripts)
-    head.base.php                Shared base <head> (meta, Tailwind CDN)
-    notification.php             Global notification container
+---
 
-assets/
-  js/
-    home.js                      Home page entry — imports bootstrap, inits modals
-    config/app.js                Exposes $serverFlash from PHP to JS
-    services/rooms.js            JS API client — createRoom(), joinRoom(), etc.
-    services/error-handler.js    Parses API error responses
-    components/
-      modal.js                   Modal open/close orchestration + init
-      core/
-        bootstrap.js             Flash message handling on page load
-        navigation.js            goToRoom() — redirect helper
-      create-room/               create-room.js, validation.js, ui.js
-      join-room/                 join-room.js, validation.js, ui.js
-      enter-username/            enter-username.js, validation.js, ui.js, containerState.js
-      cooldown/
-        cooldown-storage.js      localStorage cooldown persistence (COOLDOWN_KEYS)
-      room-header/
-        room-header.js           Room header UI logic
-      ui/
-        button-state.js          setButtonState(btn, 'idle'|'creating'|'cooldown', opts)
-        cooldown.js              startCooldown(remaining, onTick, onDone)
-        flash.js                 flash.set() / flash.get() — cross-page flash messages
-        notification.js          notify.error() / notify.success() — toast notifications
-      utils/
-        input-format.js          enforceUpperCaseMaxLength()
-        reset-form.js            Form field reset helpers
-      snow-animation.js          Decorative snow effect
-```
+## 3. Feature Creation Rules (CRITICAL)
 
-## PHP Conventions
+All new features MUST follow existing structure.  
+Do not invent new architectural patterns.
 
-### Every PHP file starts with:
-```php
-<?php
-declare(strict_types=1);
-```
+### 3.1 Feature Definition
 
-### Autoloading
-PSR-4 via Composer. Namespaces map to directories:
-- `App\Controllers` → `app/Controllers/`
-- `App\Services` → `app/Services/`
-- `App\Repositories` → `app/Repositories/`
+A feature is any user interaction flow such as:
+- create room
+- join room
+- enter username
+- room chat
+- player controls
 
-Non-autoloaded files (config, helpers) use `require_once` with `BASE_PATH` constant:
-```php
-require_once BASE_PATH . '/config/supabase.php';
-require_once BASE_PATH . '/helpers/rate-limit.php';
-```
+Each feature must include:
+- backend API (if required)
+- service layer (if logic is reusable)
+- frontend JS module
+- UI helpers (if needed)
 
-### API Endpoint Pattern
-Every API file in `api/` follows this order:
-1. `declare(strict_types=1)`
-2. `require_once` config and helper files
-3. `header('Content-Type: application/json')`
-4. `requireIdentity()` if auth required
-5. Method check → `handleError('METHOD_NOT_ALLOWED')`
-6. Parse and validate input via validator helpers
-7. Business logic / Supabase call
-8. `jsonResponse(true, $statusCode, ['data' => $result])`
+---
 
-### Supabase Calls
-Always via `supabaseRequest($method, $endpoint, $body)` from `config/supabase.php`:
-```php
-$response = supabaseRequest('POST', '/rest/v1/rooms', [...]);
-if ($response['status'] >= 400) {
-    handleError('DUPLICATE_ROOM_CODE');
-}
-```
+### 3.2 Backend API Rules
 
-### Error Handling
-Use `handleError(string $errorCode)` — never echo raw errors. Error codes are defined centrally in `config/error-handler.php`.
+Path format:
 
-### Response Format
-```php
-jsonResponse(bool $success, int $status, array $payload);
-// e.g. jsonResponse(true, 201, ['data' => $room]);
-// e.g. jsonResponse(false, 422, ['message' => '...']);
-```
+api/<domain>/<feature>.php
 
-## JavaScript Conventions
 
-### ES Modules — no bundler
-All JS uses native ES module `import`/`export`. No Webpack, Vite, or build step.
+Example:
+- api/rooms/create-room.php
+- api/rooms/room-info.php
 
-### Feature Module Structure
-Each modal feature (create-room, join-room, enter-username) is split into:
-- `[feature].js` — main orchestration, event listeners, async flow
-- `validation.js` — pure validation logic, returns `{ valid, errors }`
-- `ui.js` — DOM manipulation, showErrors(), clearErrors()
+Rules:
+- Always group by domain first
+- One endpoint = one responsibility
+- Must follow lifecycle:
+  bootstrap → auth → validation → logic → response
+- Never place API files outside domain folders
 
-### JS API Calls
-All fetch calls go through `assets/js/services/rooms.js`. Never fetch directly from feature components.
+---
 
-### Button State Pattern
-```js
-setButtonState(btn, 'idle');
-setButtonState(btn, 'creating');
-setButtonState(btn, 'cooldown', { remaining: seconds });
-```
+### 3.3 Frontend Feature Structure
 
-### Cooldown Pattern
-Cooldowns persist across page refreshes via `cooldown-storage.js` (localStorage):
-```js
-persistCooldown(COOLDOWN_KEYS.CREATE_ROOM, retryAfter);
-const remaining = getRemainingCooldown(COOLDOWN_KEYS.CREATE_ROOM);
-clearCooldown(COOLDOWN_KEYS.CREATE_ROOM);
-```
+Path:
 
-### Flash Messages
-Cross-page flash (e.g. after redirect):
-```js
-flash.set('room_created', 'Room created successfully!');
-// On next page load, bootstrap.js reads and displays it
-```
+assets/js/components/<feature>/
 
-### Notifications (same-page toasts)
-```js
-notify.error('Something went wrong.');
-notify.success('Room created!');
-```
 
-## Environment Setup
+Required structure:
+- `<feature>.js` → orchestration (events + flow)
+- `validation.js` → pure validation logic
+- `ui.js` → DOM manipulation only
 
-```bash
-# Local development
-http://localhost/online-karaoke
+Rules:
+- No fetch() inside feature modules
+- All API calls must go through `assets/js/services/`
 
-# .env required keys (see .env.example)
+---
+
+### 3.4 Shared Frontend Services
+
+Path:
+
+assets/js/services/
+
+
+Rules:
+- Only layer allowed to communicate with backend APIs
+- Must expose reusable functions (e.g. createRoom, joinRoom)
+- Feature modules must NEVER call fetch directly
+
+---
+
+### 3.5 UI System Rules
+
+- PHP renders modals in `components/modals/`
+- JS enhances behavior only (open/close/init)
+- UI utilities must be reusable and framework-agnostic
+
+---
+
+### 3.6 Golden Rule for Features
+
+Before creating anything:
+1. Check existing features first
+2. Mirror existing implementation patterns
+3. Extend instead of duplicating
+4. Never introduce new structure inside a feature
+
+---
+
+## 4. Frontend System (JavaScript)
+
+### 4.1 ES Modules Only
+- Native ES module system
+- No bundlers (no Vite/Webpack)
+
+---
+
+### 4.2 Strict Separation
+
+Feature modules must NOT:
+- call fetch directly
+- handle API logic
+- manage global state
+
+They CAN:
+- handle UI events
+- call service functions
+- manage local UI state
+
+---
+
+### 4.3 UI Utilities
+
+Shared utilities exist in:
+
+assets/js/components/ui/
+
+
+Includes:
+- button-state.js
+- cooldown.js
+- notification.js
+- flash.js
+
+---
+
+### 4.4 UX Patterns
+
+- Flash messages = cross-page events
+- Notifications = in-page feedback
+- Cooldowns persist via localStorage
+- Button state is explicit (idle / loading / cooldown)
+
+---
+
+## 5. Hard Constraints
+
+These rules override all others:
+
+- Never introduce new folder structures
+- Never bypass Service layer for API calls
+- Never place business logic inside controllers or pages
+- Never create duplicate implementations of features
+- Supabase is the only data source (REST API only)
+- Always follow existing feature patterns before creating new ones
+
+---
+
+## 6. Environment
+
+Local development:
+- Laragon
+- PHP 8.3
+- `.env` required
+
+Required variables:
+
 SUPABASE_URL=
 SUPABASE_ANON_KEY=
 SUPABASE_SERVICE_KEY=
 APP_ENV=local
-```
 
-No build step required. PHP files are served directly via Laragon/Apache.
 
-## Key Things to Know
+---
 
-- **Identity is session-based**, not full auth. `requireIdentity()` checks for a session username, not a logged-in account.
-- **Supabase is the only data store.** All DB operations go through the REST API, never a direct PDO connection.
-- **No JS framework.** Everything is vanilla JS with ES modules. Don't suggest React/Vue patterns.
-- **No bundler.** Don't suggest importing npm packages directly — CDN or manual inclusion only.
-- **Tailwind via CDN.** No `tailwind.config.js`. Custom values (accent color, muted, surface) are defined in a `<style>` or config block in the layout head.
-- **Rate limiting is server-side** (`helpers/rate-limit.php`) with a client-side cooldown mirror (`cooldown-storage.js`) for UX.
+## Final Rule
+
+This file is the single source of architectural behavior for Claude Code.  
+If a rule is unclear, follow existing code patterns in the repository rather than inventing new ones.

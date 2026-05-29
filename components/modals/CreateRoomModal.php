@@ -1,6 +1,6 @@
 <div id="create-room-modal" class="create-room-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
     <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
-    <div class="relative w-full max-w-[410px] rounded-[14px] border border-white/5 bg-[#0a0a0a] shadow-2xl animate-fade-in-up overflow-hidden">
+    <div class="relative w-full max-w-[420px] rounded-[8px] border border-white/5 bg-[#0a0a0a] shadow-2xl animate-fade-in-up overflow-hidden">
 
         <div class="flex items-center justify-between px-8 pt-8 pb-6">
             <div>
@@ -20,9 +20,9 @@
             </div>
 
             <details class="group rounded-lg border border-white/5 bg-white/[0.02] overflow-hidden">
-                <summary class="flex items-center justify-between px-2 py-1.5 cursor-pointer hover:bg-white/[0.03] transition-all duiration-700">
-                    <span class="text-[13px] font-light text-white/60">Advanced options</span>
-                    <span class="material-symbols-outlined font-light text-white/30 transition-transform group-open:rotate-180 ease-in-out transition-all duration-700">expand_more</span>
+                <summary class="flex items-center bg-white/[0.02] justify-between px-2 py-1.5 cursor-pointer hover:bg-white/[0.03] transition-all duiration-700">
+                    <span class="text-[13px] pl-1.5 font-light text-white/60">Advanced options</span>
+                    <span class="material-symbols-outlined font-light text-white/30 transition-transform group-open:rotate-180 ease-in-out transition-all duration-500">expand_more</span>
                 </summary>
                 <div class="p-4 pt-4 border-t border-white/5 flex flex-col gap-2.5">
                     <div class="flex flex-col gap-1.5">
@@ -32,14 +32,14 @@
                         <div class="text-red-400 text-xs hidden" data-error="room-code"></div>
                     </div>
 
-                    <div class="flex items-center justify-between p-2 border-t border-white/10">
+                    <div class="flex items-center justify-between pl-[2px] p-2 border-t border-white/10">
                         <div class="flex flex-col">
                             <span class="text-sm font-light text-white/60">Private Room</span>
                             <span class="text-xs text-muted/50">Toggle to enable password protection</span>
                         </div>
-                        <label class="relative inline-flex h-5 w-9 cursor-pointer items-center rounded-full bg-white/10 peer-checked:bg-accent transition-colors">
+                        <label class="relative inline-flex h-5 w-9 cursor-pointer items-center rounded-full bg-white/10 peer-checked:bg-accent transition-colors duration-500 ease-in">
                             <input id="privateRoomToggle" type="checkbox" class="sr-only peer"/>
-                            <span class="inline-block h-4 w-4 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-5 peer-checked:bg-accent"></span>
+                            <span class="inline-block h-4 w-4 rounded-full bg-white/50 shadow-sm transition-transform peer-checked:translate-x-5 peer-checked:bg-accent"></span>
                         </label>
                     </div>
 
@@ -52,12 +52,15 @@
             </details>
         </div>
 
-        <div class="flex items-center justify-end gap-3 px-8 py-6 border-t border-white/5">
-            <button class="modal-cancel px-5 py-2.5 rounded-xl text-sm font-medium text-muted/60 hover:text-white hover:bg-white/5 transition-colors">Cancel</button>
-            <button id="create-room-submit" type="submit" class="px-8 py-2.5 rounded-xl text-sm font-light bg-black text-white hover:bg-black/60 transition-colors flex items-center gap-2">
-                <span class="btn-spinner hidden w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></span>
-                <span class="btn-text">Create Room</span>
+        <div class="flex items-center gap-3 px-4 py-4 border-t border-white/5">
+            <button class="modal-cancel flex-1 flex justify-center text-white items-center py-2.5 rounded-lg text-sm font-light bg-white/5 hover:bg-white/10 transition-colors">
+                Cancel
+            </button>
+            <button id="create-room-submit" type="submit" class="flex-1 flex justify-center items-center gap-2 py-2.5 rounded-lg text-sm font-light bg-white/80 text-black hover:bg-white/100 transition-colors">
+                <span class="btn-spinner hidden w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin"></span>
+                <span class="btn-text font-semibold">Create Room</span>
             </button>
         </div>
+        
     </div>
 </div>

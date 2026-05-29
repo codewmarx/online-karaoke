@@ -1,6 +1,6 @@
 <div id="create-room-modal" class="create-room-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
     <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
-    <div class="relative w-full max-w-[410px] rounded-[14px] border border-white/5 bg-[#0a0a0a] shadow-2xl overflow-hidden">
+    <div class="relative w-full max-w-[410px] rounded-[14px] border border-white/5 bg-[#0a0a0a] shadow-2xl animate-fade-in-up overflow-hidden">
 
         <div class="flex items-center justify-between px-8 pt-8 pb-6">
             <div>
@@ -14,38 +14,38 @@
 
         <div class="px-4 pb-4 flex flex-col gap-4">
             <div class="flex flex-col gap-2">
-                <label for="room-name" class="text-sm font-light text-white/80">Room Name</label>
-                <input id="room-name" type="text" placeholder="ex. Relapse Room" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-sm outline-hidden focus:border-white/10 transition-colors"/>
+                <label for="room-name" class="text-sm font-light text-white/60">Room Name</label>
+                <input id="room-name" type="text" placeholder="e.g. Relapse Room" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-sm outline-hidden focus:border-white/10 transition-colors"/>
                 <div class="text-red-400 text-xs hidden" data-error="room-name"></div>
             </div>
 
             <details class="group rounded-lg border border-white/5 bg-white/[0.02] overflow-hidden">
-                <summary class="flex items-center justify-between px-3 py-1.5 cursor-pointer hover:bg-white/[0.03] transition-colors">
-                    <span class="text-[12px] font-light text-white/60">Advanced options</span>
-                    <span class="material-symbols-outlined font-light text-white/30 transition-transform group-open:rotate-180">expand_more</span>
+                <summary class="flex items-center justify-between px-2 py-1.5 cursor-pointer hover:bg-white/[0.03] transition-all duiration-700">
+                    <span class="text-[13px] font-light text-white/60">Advanced options</span>
+                    <span class="material-symbols-outlined font-light text-white/30 transition-transform group-open:rotate-180 ease-in-out transition-all duration-700">expand_more</span>
                 </summary>
-                <div class="p-4 pt-4 border-t border-white/5 flex flex-col gap-5">
+                <div class="p-4 pt-4 border-t border-white/5 flex flex-col gap-2.5">
                     <div class="flex flex-col gap-1.5">
-                        <label for="room-code" class="text-sm font-medium text-white">Custom Room Code (Optional)</label>
-                        <input id="room-code" type="text" placeholder="e.g. ABC123" maxlength="6" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 placeholder:text-muted/40 text-white text-sm outline-none focus:border-accent/40 transition-colors"/>
-                        <p class="text-xs text-muted/40">Auto-generate 6 characters if left empty</p>
+                        <label for="room-code" class="text-sm font-light text-white/60">Custom Room Code (optional)</label>
+                        <input id="room-code" type="text" placeholder="e.g. ABC123" maxlength="6" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-white text-sm outline-none focus:border-accent/40 transition-colors"/>
+                        <p class="text-xs text-muted/50">Auto-generate 6 characters if left empty</p>
                         <div class="text-red-400 text-xs hidden" data-error="room-code"></div>
                     </div>
 
-                    <div class="flex items-center justify-between p-4 rounded-xl border border-white/5 bg-white/[0.02]">
+                    <div class="flex items-center justify-between p-2 border-t border-white/10">
                         <div class="flex flex-col">
-                            <span class="text-sm font-medium text-white">Private Room</span>
-                            <span class="text-xs text-muted/40">Enable password protection</span>
+                            <span class="text-sm font-light text-white/60">Private Room</span>
+                            <span class="text-xs text-muted/50">Toggle to enable password protection</span>
                         </div>
                         <label class="relative inline-flex h-5 w-9 cursor-pointer items-center rounded-full bg-white/10 peer-checked:bg-accent transition-colors">
                             <input id="privateRoomToggle" type="checkbox" class="sr-only peer"/>
-                            <span class="inline-block h-4 w-4 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-4"></span>
+                            <span class="inline-block h-4 w-4 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-5 peer-checked:bg-accent"></span>
                         </label>
                     </div>
 
                     <div id="passwordField" class="flex flex-col gap-1.5 hidden">
-                        <label class="text-sm font-medium text-white">Room Password</label>
-                        <input id="room-password" type="password" placeholder="Enter password" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 placeholder:text-muted/40 text-sm text-white outline-none focus:border-accent/40 transition-colors"/>
+                        <label class="text-sm font-light text-white/60">Room Password</label>
+                        <input id="room-password" type="password" placeholder="Enter password" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-sm text-white outline-none focus:border-accent/40 transition-colors"/>
                         <div class="text-red-400 text-xs hidden" data-error="room-password"></div>
                     </div>
                 </div>

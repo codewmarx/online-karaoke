@@ -2,13 +2,12 @@
     <div class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
     <div class="relative w-full max-w-[420px] rounded-[8px] border border-white/5 bg-[#0a0a0a] shadow-2xl animate-fade-in-up overflow-hidden">
 
-        <div class="flex items-center justify-between px-8 pt-8 pb-6">
+        <div class="flex items-center justify-between px-4 pt-5 pb-5">
             <div>
-                <h2 class="text-xl font-semibold text-white">Create a Room</h2>
-                <p class="text-sm text-muted/50 mt-1">Start your karaoke session instantly.</p>
+                <h2 class="text-lg font-light text-white">Create a Room</h2>
             </div>
-            <button class="modal-close group flex items-center justify-center w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 transition-colors">
-                <span class="material-symbols-outlined text-[20px] text-white/60 group-hover:text-white">close</span>
+            <button class="modal-close group flex items-center justify-center w-4 h-4 transition-colors">
+                <span class="material-symbols-outlined text-[16px] text-white/60 group-hover:text-white">close</span>
             </button>
         </div>
 

@@ -146,11 +146,51 @@ Rules:
 
 ---
 
-### 3.5 UI System Rules
+### 3.5 UI Component Placement
 
-- PHP renders modals in `components/modals/`
-- JS enhances behavior only (open/close/init)
-- UI utilities must be reusable and framework-agnostic
+#### Layout Infrastructure
+
+Path:
+layouts/partials/
+
+Purpose:
+Shared layout-level UI used across pages.
+
+Examples:
+- head.php
+- head.base.php
+- notification.php
+
+#### Reusable PHP Components
+
+Path:
+components/
+
+Purpose:
+Reusable UI components independent of page layouts.
+
+Examples:
+- modals/
+- future cards, badges, banners
+
+#### Frontend UI Utilities
+
+Path:
+assets/js/components/ui/
+
+Purpose:
+Reusable UI behavior and state management.
+
+Examples:
+- notification.js
+- flash.js
+- button-state.js
+- cooldown.js
+
+Rules:
+- No API communication
+- No business logic
+- Framework-agnostic utilities only
 
 ---
 

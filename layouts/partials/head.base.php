@@ -46,7 +46,7 @@ tailwind.config = {
             },
             keyframes: {
                 'fade-in-down': {
-                    '0%': { opacity: '0', transform: 'translateY(-16px) scale(0.98)' },
+                    '0%': { opacity: '0', transform: 'translateY(-16px) scale(0.80)' },
                     '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
                 }
             },

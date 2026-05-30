@@ -43,6 +43,15 @@ tailwind.config = {
                 lg: "0.5rem",
                 xl: "0.75rem",
                 full: "9999px"
+            },
+            keyframes: {
+                'fade-in-down': {
+                    '0%': { opacity: '0', transform: 'translateY(-16px) scale(0.98)' },
+                    '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+                }
+            },
+            animation: {
+                'fade-in-down': 'fade-in-down 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards'
             }
         }
     }

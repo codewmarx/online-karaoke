@@ -11,18 +11,23 @@
             </button>
         </div>
 
-        <div class="mx-4 border-t border-white/5 pb-4"></div>
+        <div class="mx-4 border-t border-white/5 pb-3"></div>
 
-        <div class="px-4 pb-2.5 flex flex-col gap-2">
+        <div class="px-4 pb-2 flex flex-col gap-3">
             <div class="flex flex-col gap-2">
                 <label for="join-room-code" class="text-xs font-light text-white/60">Room Code</label>
-                <input id="join-room-code" type="text" placeholder="Enter 6-character room code" maxlength="6" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/30 transition-colors"/>
+                <input id="join-room-code" type="text" placeholder="e.g., ABC123" maxlength="6" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/30 transition-colors"/>
                 <div class="text-red-400 pl-0.5 text-xs hidden" data-error="join-room-code"></div>
             </div>
 
-            <div id="join-password-field" class="flex flex-col gap-2 max-h-0 opacity-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div id="joinRoomPasswordField" class="flex flex-col gap-2 max-h-0 opacity-0 overflow-hidden transition-all duration-500 ease-in-out">
                 <label for="join-room-password" class="text-xs font-light text-white/60">Room Password</label>
-                <input id="join-room-password" type="password" placeholder="Enter password" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-[13px] text-white outline-none focus:border-accent/40 transition-colors"/>
+                <div class="relative w-full">
+                    <input id="join-room-password" type="password" placeholder="Enter password" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-[13px] text-white outline-none focus:border-accent/40 transition-colors"/>
+                    <button type="button" id="toggle-password" class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6 text-white/30 hover:text-white/60 transition-colors select-none">
+                        <span class="material-symbols-outlined text-[18px]" id="pass-icon">visibility</span>
+                    </button>
+                </div>
                 <p class="text-[11px] pl-0.5 text-muted/50">This room requires a password to join.</p>
                 <div class="text-red-400 pl-0.5 text-xs hidden" data-error="join-room-password"></div>
             </div>

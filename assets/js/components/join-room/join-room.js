@@ -108,7 +108,7 @@ export function initJoinRoom(modal) {
 }
 
 function showPasswordField(modal) {
-    const el = modal.querySelector('#join-password-field');
+    const el = modal.querySelector('#joinRoomPasswordField');
     if (!el) return;
 
     el.classList.remove('opacity-0', 'max-h-0');

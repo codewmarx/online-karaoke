@@ -10,7 +10,7 @@ import { initJoinRoom } from './join-room/join-room.js';
         initCreateRoom(modal);
 
         const privateToggle = modal.querySelector('#privateRoomToggle');
-        const passwordField = modal.querySelector('#passwordField');
+        const passwordField = modal.querySelector('#createRoomPasswordField');
         const closeBtn = modal.querySelector('.modal-close');
         const cancelBtn = modal.querySelector('.modal-cancel');
         const passwordInput = modal.querySelector('#room-password');

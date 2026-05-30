@@ -15,9 +15,9 @@
 
         <div class="px-4 pb-4 flex flex-col gap-4">
             <div class="flex flex-col gap-2">
-                <label for="room-name" class="text-sm font-light text-white/60">Room Name</label>
-                <input id="room-name" type="text" placeholder="e.g., Relapse Room" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-sm outline-hidden focus:border-white/10 transition-colors"/>
-                <div class="text-red-400 text-xs hidden" data-error="room-name"></div>
+                <label for="room-name" class="text-xs font-light text-white/60">Room Name</label>
+                <input id="room-name" type="text" placeholder="e.g., Relapse Room" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/30 transition-colors"/>
+                <div class="text-red-400 pl-0.5 text-xs hidden" data-error="room-name"></div>
             </div>
 
             <details class="group rounded-lg border border-white/5 bg-white/[0.02] overflow-hidden">
@@ -28,7 +28,7 @@
                 <div class="p-4 pt-4 border-t border-white/5 flex flex-col gap-2.5">
                     <div class="flex flex-col gap-1.5">
                         <label for="room-code" class="text-xs font-medium text-white/60">Custom Room Code (optional)</label>
-                        <input id="room-code" type="text" placeholder="e.g., ABC123" maxlength="6" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-white text-sm outline-none focus:border-accent/40 transition-colors"/>
+                        <input id="room-code" type="text" placeholder="e.g., ABC123" maxlength="6" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-white text-[13px] outline-none focus:border-accent/40 transition-colors"/>
                         <p class="text-[11px] text-muted/50">Left blank & we'll generate a random 6-character code.</p>
                         <div class="text-red-400 text-xs hidden" data-error="room-code"></div>
                     </div>
@@ -46,8 +46,13 @@
 
                     <div id="passwordField" class="flex flex-col gap-1.5 hidden">
                         <label class="text-xs font-light text-white/60">Room Password</label>
-                        <input id="room-password" type="password" placeholder="Enter password" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-sm text-white outline-none focus:border-accent/40 transition-colors"/>
-                        <div class="text-red-400 text-xs hidden" data-error="room-password"></div>
+                        <div class="relative w-full">
+                            <input id="room-password" type="password" placeholder="Enter password" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-[13px] text-white outline-none focus:border-accent/40 transition-colors"/>
+                            <button type="button" id="toggle-password" class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6 text-white/30 hover:text-white/60 transition-colors select-none">
+                                <span class="material-symbols-outlined text-[18px]" id="pass-icon">visibility</span>
+                            </button>
+                        </div>
+                        <div class="text-red-400 pl-0.5 text-xs hidden" data-error="room-password"></div>
                     </div>
                 </div>
             </details>

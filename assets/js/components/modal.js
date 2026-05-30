@@ -13,6 +13,9 @@ import { initJoinRoom } from './join-room/join-room.js';
         const passwordField = modal.querySelector('#passwordField');
         const closeBtn = modal.querySelector('.modal-close');
         const cancelBtn = modal.querySelector('.modal-cancel');
+        const passwordInput = modal.querySelector('#room-password');
+        const togglePasswordBtn = modal.querySelector('#toggle-password');  
+        const passwordIcon = modal.querySelector('#pass-icon');
 
         privateToggle?.addEventListener('change', () => {
             passwordField.classList.toggle('hidden', !privateToggle.checked);
@@ -24,6 +27,13 @@ import { initJoinRoom } from './join-room/join-room.js';
 
         cancelBtn?.addEventListener('click', () => {
             modal.classList.add('hidden');
+        });
+
+        togglePasswordBtn?.addEventListener('click', () => {
+            const isPassword = passwordInput.type === 'password';
+            passwordInput.type = isPassword ? 'text' : 'password';
+
+            passwordIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
         });
     }
 

@@ -1,5 +1,5 @@
 
-  <div id="app-notif" class="fixed top-8 right-8 z-[9999] hidden w-full max-w-[380px]">
+  <div id="app-notif" class="fixed top-8 right-8 max-md:top-auto max-md:bottom-4 max-md:left-4 max-md:right-4 max-md:max-w-[calc(100%-32px)] max-md:mx-auto z-[9999] hidden w-full max-w-[380px]">
     <div id="notif-box" class="relative flex gap-3 items-center bg-[#0a0a0a] border border-white/5 rounded-lg shadow-2xl px-4 py-3 pr-10 animate-fade-in-down transition-all duration-500 overflow-hidden">
       <div id="notif-icon" class="text-[18px] text-accent">
         <span class="material-symbols-outlined">

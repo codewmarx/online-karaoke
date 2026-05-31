@@ -10,27 +10,78 @@ import { notify } from '../ui/notification.js';
 
 export function initJoinRoom(modal) {
 
+    const input = modal.querySelector('#join-room-code');
+    const submitBtn = modal.querySelector('#join-room-submit');
+    const passwordInput = modal.querySelector('#join-room-password');
+    const passwordHint = modal.querySelector('#password-hint');
+    const passFieldContainer = modal.querySelector('#joinRoomPasswordField');
+
+    if (!input || !submitBtn) return;
+
     let requiresPassword = false;
+
+    function hidePasswordField() {
+        if (!passFieldContainer) return;
+
+        passFieldContainer.classList.remove('opacity-100', 'max-h-40');
+        passFieldContainer.classList.add('opacity-0', 'max-h-0');
+
+        if (passwordInput) {
+            passwordInput.value = '';
+            passwordInput.classList.remove('border-red-500');
+        }
+
+        if (passwordHint) {
+            passwordHint.textContent = '';
+            passwordHint.classList.add('hidden');
+        }
+    }
 
     function resetPasswordState() {
         if (!requiresPassword) return;
 
         clearErrors();
         requiresPassword = false;
-        hidePasswordField(modal);
+        hidePasswordField();
+
         if (submitBtn) {
             setButtonState(submitBtn, 'idle', { text: 'Join Room' });
         }
 
-         if (passwordInput) { passwordInput.classList.remove('border-red-500'); }
-         if (passwordHint) { passwordHint.classList.add('hidden'); }
+        input.value = '';
     }
 
-    const input = modal.querySelector('#join-room-code');
-    const submitBtn = modal.querySelector('#join-room-submit');
-    
-    const passwordInput = modal.querySelector('#join-room-password');
-    const passwordHint = modal.querySelector('#password-hint');
+    function showPasswordField() {
+        if (!passFieldContainer) return;
+
+        passFieldContainer.classList.remove('opacity-0', 'max-h-0');
+        passFieldContainer.classList.add('opacity-100', 'max-h-40');
+        
+        if (passwordInput) { passwordInput.focus(); }
+    }
+
+    const closeButtons = modal.querySelectorAll('.modal-close, .modal-cancel');
+    closeButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            resetPasswordState();
+            modal.classList.add('hidden');
+        });
+    });
+
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            resetJoinState();
+            modal.classList.add('hidden');
+        }
+    });
+
+    enforceUpperCaseMaxLength(input, 6);
+
+    input.addEventListener('input', () => {
+        if (requiresPassword) {
+            resetPasswordState();
+        }
+    });
 
     if (passwordInput) {
         passwordInput.addEventListener('input', () => {
@@ -42,18 +93,11 @@ export function initJoinRoom(modal) {
         });
     }
 
-    if (!input || !submitBtn) return;
-
-    enforceUpperCaseMaxLength(input, 6);
-
-    input.addEventListener('input', () => {
-        resetPasswordState();
-    });
-
     submitBtn.addEventListener('click', async (e) => {
         console.log('clicked');
         e.preventDefault();
         if (submitBtn.disabled) return;
+
         clearErrors();
         
         const code = input.value.trim().toUpperCase();
@@ -125,36 +169,4 @@ export function initJoinRoom(modal) {
         
         modal.classList.remove('pointer-events-none');
     });
-
-}
-
-function showPasswordField(modal) {
-    const el = modal.querySelector('#joinRoomPasswordField');
-    if (!el) return;
-
-    el.classList.remove('opacity-0', 'max-h-0');
-    el.classList.add('opacity-100', 'max-h-40');
- 
-    const input = el.querySelector('input');
-    if (input) input.focus();
-}
-
-function hidePasswordField(modal) {
-    const el = modal.querySelector('#joinRoomPasswordField');
-    if (!el) return;
-
-     el.classList.remove('opacity-100', 'max-h-40');
-     el.classList.add('opacity-0', 'max-h-0');
-
-     const passInput = modal.querySelector('#join-room-password');
-     if (passInput) {
-        passInput.value = '';
-        passInput.classList.remove('border-red-500');
-     }
-
-     const passHint = modal.querySelector('#password-hint');
-     if (passHint) {
-        passHint.textContent = '';
-        passHint.classList.add('hidden');
-     }
 }

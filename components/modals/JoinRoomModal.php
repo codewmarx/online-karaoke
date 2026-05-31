@@ -23,7 +23,7 @@
             <div id="joinRoomPasswordField" class="flex flex-col gap-2 max-h-0 opacity-0 overflow-hidden transition-all duration-500 ease-in-out">
                 <label for="join-room-password" class="text-xs font-light text-white/60">Room Password</label>
                 <div class="relative w-full">
-                    <input id="join-room-password" type="password" placeholder="Enter password" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-[13px] text-white outline-none focus:border-accent/40 transition-colors"/>
+                    <input id="join-room-password" type="password" placeholder="Enter password" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/40 text-[13px] text-white outline-none focus:border-white/30 transition-colors"/>
                     <button type="button" id="join-toggle-password" class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6 text-white/30 hover:text-white/60 transition-colors select-none">
                         <span class="material-symbols-outlined text-[18px]" id="join-pass-icon">visibility</span>
                     </button>

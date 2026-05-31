@@ -15,6 +15,7 @@ export function initJoinRoom(modal) {
     function resetPasswordState() {
         if (!requiresPassword) return;
 
+        clearErrors();
         requiresPassword = false;
         hidePasswordField(modal);
         if (submitBtn) {
@@ -52,6 +53,7 @@ export function initJoinRoom(modal) {
     submitBtn.addEventListener('click', async (e) => {
         console.log('clicked');
         e.preventDefault();
+        if (submitBtn.disabled) return;
         clearErrors();
         
         const code = input.value.trim().toUpperCase();

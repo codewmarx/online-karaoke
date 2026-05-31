@@ -16,7 +16,7 @@
         <div class="px-4 pb-2 flex flex-col gap-3">
             <div class="flex flex-col gap-2">
                 <label for="join-room-code" class="text-xs font-light text-white/60">Room Code</label>
-                <input id="join-room-code" type="text" placeholder="e.g., ABC123" maxlength="6" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/30 transition-colors"/>
+                <input id="join-room-code" type="text" placeholder="Enter the 6-character code" maxlength="6" class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/30 transition-colors"/>
                 <div class="text-red-400 pl-0.5 text-xs hidden" data-error="join-room-code"></div>
             </div>
 

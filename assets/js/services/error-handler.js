@@ -1,7 +1,7 @@
 
 const errorMap = {
     NO_INTERNET: 'No internet connection. Please try again.',
-    SERVICE_UNAVAILABLE: 'Service temporary unavailable',
+    SERVICE_UNAVAILABLE: 'Service temporarily unavailable',
     /**
      * SERVICE TEMPORARY UNAVAILABLE || 
      * SERVICE TEMPORARILY UNAVAILABLE

@@ -7,7 +7,7 @@ export function showErrors(errors) {
 }
 
 export function clearErrors() {
-    document.querySelectorAll(['data-error']).forEach(el => {
+    document.querySelectorAll('[data-error]').forEach(el => {
         el.textContent = '';
         el.classList.add('hidden');
     });
@@ -19,4 +19,10 @@ function show(field, message) {
 
     el.textContent = message;
     el.classList.remove('hidden');
+}
+
+export function clearJoinInputFields() {
+    document.querySelectorAll(['input']).forEach(el => {
+        el.textContent = '';
+    });
 }

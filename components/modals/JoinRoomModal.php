@@ -29,7 +29,6 @@
                     </button>
                 </div>
                 <p class="text-[11px] pl-0.5 text-muted/50">This room requires a password to join.</p>
-                <div class="text-red-400 pl-0.5 text-xs hidden" data-error="join-room-password"></div>
             </div>
         </div>
 

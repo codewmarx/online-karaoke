@@ -12,6 +12,19 @@ export function initJoinRoom(modal) {
 
     let requiresPassword = false;
 
+    function resetPasswordState() {
+        if (!requiresPassword) return;
+
+        requiresPassword = false;
+        hidePasswordField(modal);
+        if (submitBtn) {
+            setButtonState(submitBtn, 'idle', { text: 'Join Room' });
+        }
+
+         if (passwordInput) { passwordInput.classList.remove('border-red-500'); }
+         if (passwordHint) { passwordHint.classList.add('hidden'); }
+    }
+
     const input = modal.querySelector('#join-room-code');
     const submitBtn = modal.querySelector('#join-room-submit');
     
@@ -31,6 +44,10 @@ export function initJoinRoom(modal) {
     if (!input || !submitBtn) return;
 
     enforceUpperCaseMaxLength(input, 6);
+
+    input.addEventListener('input', () => {
+        resetPasswordState();
+    });
 
     submitBtn.addEventListener('click', async (e) => {
         console.log('clicked');
@@ -53,6 +70,8 @@ export function initJoinRoom(modal) {
                 }           
 
                 return;
+            } else {
+                
             }
 
             // temporary flash message until we implement password validation
@@ -116,4 +135,24 @@ function showPasswordField(modal) {
  
     const input = el.querySelector('input');
     if (input) input.focus();
+}
+
+function hidePasswordField(modal) {
+    const el = modal.querySelector('#joinRoomPasswordField');
+    if (!el) return;
+
+     el.classList.remove('opacity-100', 'max-h-40');
+     el.classList.add('opacity-0', 'max-h-0');
+
+     const passInput = modal.querySelector('#join-room-password');
+     if (passInput) {
+        passInput.value = '';
+        passInput.classList.remove('border-red-500');
+     }
+
+     const passHint = modal.querySelector('#password-hint');
+     if (passHint) {
+        passHint.textContent = '';
+        passHint.classList.add('hidden');
+     }
 }

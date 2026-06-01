@@ -9,23 +9,6 @@ export function initCreateRoomModal() {
 
     initCreateRoom(modal);
 
-    const privateToggle = modal.querySelector('#privateRoomToggle');
-    const passwordField = modal.querySelector('#createRoomPasswordField');
-    const closeBtn = modal.querySelector('.modal-close');
-    const cancelBtn = modal.querySelector('.modal-cancel');
-
-    privateToggle?.addEventListener('change', () => {
-        passwordField.classList.toggle('hidden', !privateToggle.checked);
-    });
-
-    closeBtn?.addEventListener('click', () => {
-        modal.classList.add('hidden');
-    });
-
-    cancelBtn?.addEventListener('click', () => {
-        modal.classList.add('hidden');
-    });
-
     initPasswordToggle('room-password', 'toggle-password', 'pass-icon');
 }
 

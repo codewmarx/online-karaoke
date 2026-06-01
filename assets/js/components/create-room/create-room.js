@@ -14,13 +14,14 @@ import { flash } from '../ui/flash.js';
         const submitBtn = modal.querySelector('#create-room-submit');
         if (!submitBtn) return;
         
+        const roomNameInput = modal.querySelector('#room-name');
+        const roomCodeInput = modal.querySelector('#room-code');
+        const privateToggle = modal.querySelector('#privateRoomToggle');
+        const passwordInput = modal.querySelector('#room-password');
+        const passwordFieldContainer = modal.querySelector('#createRoomPasswordField');
         const remaining = getRemainingCooldown(COOLDOWN_KEYS.CREATE_ROOM);
-        /**
-         * Implement cooldown check on page 
-         * load to prevent spamming create 
-         * room if user refreshes page after
-         * hitting rate limit.
-         */
+        
+        // cooldown check 
         if (remaining > 0) {
             startCooldown(
                 remaining,
@@ -34,7 +35,61 @@ import { flash } from '../ui/flash.js';
             );
         }
 
-        const roomCodeInput = modal.querySelector('#room-code');
+        function togglePasswordField() {
+            if (!passwordFieldContainer) return;
+            
+            if (privateToggle.checked) {
+                passwordFieldContainer.classList.remove('hidden');
+                passwordInput.focus();
+            } else {
+                passwordFieldContainer.classList.add('hidden');
+                if (passwordInput) {
+                    passwordInput.value = '';
+                    passwordInput.classList.remove('opacity-50');
+                }
+            }
+        }
+
+
+        function buildCreateRoomPayload() {
+            return {
+                room_name: roomNameInput.value.trim(),
+                room_code: roomCodeInput.value.trim() || null,
+                is_private: privateToggle.checked,
+                room_password: passwordInput.value.trim() || null,
+            };
+        } 
+
+        function resetCreateRoomState() {
+            roomNameInput.value = '';
+            roomCodeInput.value = '';
+
+            if (roomNameInput) roomNameInput.value = '';
+            if (privateToggle) privateToggle.checked = false;
+
+            togglePasswordField();
+            clearErrors();
+        }
+
+        const closeBtns = modal.querySelectorAll('.modal-close, .modal-cancel');
+        closeBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                resetCreateRoomState();
+            });
+        });
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+                resetCreateRoomState();
+            }
+        });
+
+        privateToggle.addEventListener('change', (e) => {
+            togglePasswordField();
+        });
+
         enforceUpperCaseMaxLength(roomCodeInput, 6);
 
         submitBtn.addEventListener('click', async (e) => {
@@ -60,7 +115,6 @@ import { flash } from '../ui/flash.js';
                 const room = await createRoom(payload);
                 flash.set('room_created', 'Room created successfully!');
                 goToRoom(room.room_code);
-                clearFieldsOnSubmit();
                 console.log('room created: ', room);
                 setButtonState(submitBtn, 'idle');
             } catch (err) {
@@ -86,22 +140,14 @@ import { flash } from '../ui/flash.js';
                 }
             }
         }); 
+
+        window.addEventListener('pageshow', () => {
+            if (!modal) return;
+            resetCreateRoomState();
+        });
     }
 
-    function buildCreateRoomPayload() {
-        return {
-            room_name: document.getElementById('room-name').value.trim(),
-            room_code: document.getElementById('room-code').value.trim() || null,
-            is_private: document.getElementById('privateRoomToggle').checked,
-            room_password: document.getElementById('room-password').value.trim() || null,
-        };
-    }
 
-    // function clearFieldsOnSubmit() {
-    //     document.getElementById('room-name').value = '';
-    //     document.getElementById('room-code').value = '';
-    //     document.getElementById('privateRoomToggle').checked = false;
-    //     document.getElementById('room-password').value = '';
-    // }
+
 
     

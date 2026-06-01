@@ -54,17 +54,6 @@ export function initJoinRoomModal() {
 
     initJoinRoom(modal);
 
-    const closeBtn = modal.querySelector('.modal-close');
-    const cancelBtn = modal.querySelector('.modal-cancel');
-
-    closeBtn?.addEventListener('click', () => {
-        modal.classList.add('hidden');
-    });
-
-    cancelBtn?.addEventListener('click', () => {
-        modal.classList.add('hidden');
-    });
-
     initPasswordToggle('join-room-password', 'join-toggle-password', 'join-pass-icon');
 }
 

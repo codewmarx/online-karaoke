@@ -79,13 +79,6 @@ import { flash } from '../ui/flash.js';
             });
         });
 
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) {
-                modal.classList.add('hidden');
-                resetCreateRoomState();
-            }
-        });
-
         privateToggle.addEventListener('change', (e) => {
             togglePasswordField();
         });

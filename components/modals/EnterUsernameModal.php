@@ -2,8 +2,9 @@
 $roomCode = $roomCode ?? '';
 ?>
 
-<div id="enter-username-modal" class="fixed inset-0 z-[100] flex bg-[#0a0a0a] animate-fade-in">
+<div id="enter-username-modal" class="fixed inset-0 z-[100] flex bg-[#0a0a0a] animate-fade-in-up transition-all duration-700 select-none">
     
+    <!-- left side content -->
     <div class="hidden md:flex w-1/2 flex-col justify-between p-16 bg-gradient-to-br from-[#0c0c0e] to-[#050506] border-r border-white/5 relative overflow-hidden">
         
         <div class="absolute top-8 left-8 w-72 h-72 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
@@ -15,10 +16,11 @@ $roomCode = $roomCode ?? '';
             </h1>
             
             <p class="text-sm text-white/50 leading-relaxed mb-10">
-                Enter your stage name to instantly synchronize playback, manage the live room queue, and vibe with your friends in real time.
+                Everyone has its own vibe. Make your mark on it.<br>
+                Curious what's playing? Take the mic now.
             </p>
 
-            <div class="w-full bg-white/[0.02] backdrop-blur-md border border-white/5 rounded-2xl p-5 shadow-2xl">
+            <div class="w-full bg-white/[0.02] backdrop-blur-md border border-white/5 rounded-2xl p-5 shadow-2xl mb-10">
                 <div class="flex items-center gap-4 mb-5">
                     <img src="<?= BASE_URL ?>/assets/img/all-too-well-icon.jpg" alt="Now Playing" class="w-12 h-12 rounded-lg object-cover shadow-md">
                     <div>
@@ -41,15 +43,16 @@ $roomCode = $roomCode ?? '';
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="flex flex-wrap gap-2 z-5">
-            <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide">Synced Playback</span>
-            <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide">Real-time Chat</span>
+            <div class="flex flex-wrap gap-2 z-5">
+                <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide">Shared Queue</span>
+                <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide">Real-time Chat</span>
+                <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide">Synced Audio</span>
+            </div>
         </div>
     </div>
 
 
+    <!-- right side content -->
     <div class="w-full md:w-1/2 flex items-center justify-center p-8 relative">
         
         <div class="w-full max-w-[380px] flex flex-col bg-[#0a0a0a] animate-fade-in-up">
@@ -76,7 +79,7 @@ $roomCode = $roomCode ?? '';
                 </div>
 
                 <div class="flex flex-col gap-2">
-                    <label for="username" class="text-xs font-medium text-white/60 pl-1">Stage Name</label>
+                    <label for="username" class="text-xs font-medium text-white/60 pl-1">Username</label>
                     <input id="username" type="text" placeholder="e.g., Relapse Queen" maxlength="20" autocomplete="off" autofocus
                         class="w-full px-4 py-3 rounded-lg bg-white/5 border border-transparent placeholder:text-white/20 text-white text-sm outline-none focus:border-accent/40 focus:bg-white/[0.07] transition-all"/>
                     <div class="text-red-400 pl-1 text-xs hidden" data-error="username"></div>

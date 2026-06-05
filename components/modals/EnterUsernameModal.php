@@ -40,12 +40,12 @@ $roomCode = $roomCode ?? '';
                     </div>
                     <div class="flex-1 min-w-0">
                         <span class="text-[8px] font-black tracking-widest text-white/30 uppercase block mb-0.5">Now Playing</span>
-                        <h3 class="text-sm font-bold text-white/90 tracking-tight truncate">All Too Well (10 Min Version)</h3>
+                        <h3 class="text-sm font-bold text-white/70 tracking-tight truncate">All Too Well (10 Min Version)</h3>
                         <p class="text-[11px] text-white/40 truncate ">Taylor Swift</p>
                     </div>
                 </div>
 
-                <div class="flex flex-col gap-3 mb-4 px-1">
+                <div class="flex flex-col gap-2 mb-4 px-1">
                     <div class="flex items-center gap-3">
                         <div class="w-6 h-6 rounded-full bg-white/[0.03] flex items-center justify-center border border-white/5 flex-shrink-0">
                             <svg class="w-3 h-3 text-white/40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -55,7 +55,7 @@ $roomCode = $roomCode ?? '';
                                 <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                             </svg>
                         </div>
-                        <p class="text-xs text-white/50 tracking-wide"><span class="font-bold text-white/80">5 people</span> listening together</p>
+                        <p class="text-xs text-white/50 tracking-wide">Anyone in the room can add songs</p>
                     </div>
                     
                     <div class="flex items-center gap-3">
@@ -65,27 +65,29 @@ $roomCode = $roomCode ?? '';
                                 <path opacity="0.4" d="M8 12h0m4 0h0m4 0h0" stroke-width="2.5" />
                             </svg>
                         </div>
-                        <p class="text-xs text-white/50 tracking-wide">Real-time chat is <span class="font-bold text-white/80">active</span></p>
+                        <p class="text-xs text-white/50 tracking-wide">Chat while the music plays</p>
                     </div>
                 </div>
 
                 <div class="mt-auto border border-white/5 bg-white/[0.01] rounded-xl p-3 flex items-center gap-4 group transition-colors hover:bg-white/[0.02]">
                     <div class="w-8 h-8 rounded-md bg-white/5 flex items-center justify-center border border-white/5 flex-shrink-0">
-                        <svg class="w-3.5 h-3.5 text-white/30 group-hover:text-white/60 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        <svg class="w-4 h-5 text-white/40 group-hover:text-white/70 transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="9" y="2" width="6" height="11" rx="3" />
+                            <path opacity="0.4" d="M19 10v1a7 7 0 0 1-14 0v-1" />
+                            <line opacity="0.4" x1="12" y1="18" x2="12" y2="22" />
                         </svg>
                     </div>
                     <div>
-                        <p class="text-xs font-bold text-white/70 tracking-tight">Your spot is waiting</p>
-                        <p class="text-[10px] text-white/30 mt-0.5">Claim your mic to queue the next track.</p>
+                        <p class="text-xs font-bold text-white/60 tracking-tight">What are you waiting  for?</p>
+                        <p class="text-[11px] text-white/30 mt-0.5">Tell us who you are and start singing!</p>
                     </div>
                 </div>
             </div>
 
             <div class="flex flex-wrap gap-3 z-5 relative">
-                <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Shared Queue</span>
-                <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Real-time Chat</span>
-                <span class="text-xs bg-white/[0.03] text-white/60 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Synced Audio</span>
+                <span class="text-xs bg-white/[0.03] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Shared Queue</span>
+                <span class="text-xs bg-white/[0.03] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Real-time Chat</span>
+                <span class="text-xs bg-white/[0.03] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Synced Audio</span>
             </div>
         </div>
     </div>

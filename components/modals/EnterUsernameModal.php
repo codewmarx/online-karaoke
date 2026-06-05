@@ -85,9 +85,9 @@ $roomCode = $roomCode ?? '';
             </div>
 
             <div class="flex flex-wrap gap-3 z-5 relative">
-                <span class="text-xs bg-white/[0.03] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Shared Queue</span>
-                <span class="text-xs bg-white/[0.03] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Real-time Chat</span>
-                <span class="text-xs bg-white/[0.03] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-medium tracking-wide shadow-sm hover:bg-white/5 transition-colors">Synced Audio</span>
+                <span class="text-xs bg-white/[0.02] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-light tracking-wide shadow-sm transition-colors">Shared Queue</span>
+                <span class="text-xs bg-white/[0.02] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-light tracking-wide shadow-sm transition-colors">Real-time Chat</span>
+                <span class="text-xs bg-white/[0.02] text-white/50 border border-white/5 rounded-full px-4 py-1.5 font-light tracking-wide shadow-sm transition-colors">Synced Audio</span>
             </div>
         </div>
     </div>

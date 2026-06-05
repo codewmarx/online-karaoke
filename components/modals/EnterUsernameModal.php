@@ -11,7 +11,7 @@ $roomCode = $roomCode ?? '';
         <div class="my-auto max-w-[420px] z-10 w-full mt-5 flex flex-col justify-center">
             <div class="mb-4">
                 <h1 class="text-4xl font-black text-white tracking-tight leading-[1.1] mb-2">
-                    Claim your mic.<br>
+                    Claim <span class="bg-gradient-to-r from-accent via-accent to-accent/40 bg-clip-text text-transparent">your mic.</span><br>
                     <span class="text-white/40">Drop the vibe.</span>
                 </h1>
                 <p class="text-xs text-white/40 leading-relaxed max-w-[340px]">

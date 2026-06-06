@@ -22,12 +22,12 @@ $roomCode = $roomCode ?? '';
     
                 <div class="flex items-center gap-2 mb-4">
                     <div class="flex items-center gap-2">
-                        <span class="w-1.5 h-1.5 rounded-full bg-white/60 animate-pulse shadow-[0_0_8px_rgba(255,255,255,0.5)]"></span>
+                        <span class="w-1.5 h-1.5 rounded-full bg-white/60 shadow-[0_0_8px_rgba(255,255,255,0.5)]"></span>
                         <span class="text-[9px] font-inter tracking-widest text-white/40 uppercase">Live Room</span>
                     </div>
                 </div>
 
-                <div class="flex items-center gap-3.5 bg-white/[0.02] border border-white/5 p-3 rounded-xl mb-4">
+                <div class="flex items-center gap-3.5 bg-white/[0.01] border border-white/5 p-3 rounded-xl mb-4">
                     <div class="relative w-10 h-10 rounded-3xl overflow-hidden flex-shrink-0 shadow-md ring-1 ring-white/10">
                         <img src="<?= BASE_URL ?>/assets/img/all-too-well-icon.jpg" alt="Now Playing" class="w-full h-full object-cover opacity-70 grayscale-[10%]">
                         <div class="absolute inset-0 bg-black/30 flex items-center justify-center gap-[2px]">
@@ -96,7 +96,7 @@ $roomCode = $roomCode ?? '';
         <div class="w-full max-w-[380px] flex flex-col bg-black animate-fade-in-up">
 
             <div class="mb-8">
-                <h2 class="text-2xl font-light heading text-white tracking-tight mb-1">Welcome</h2>
+                <h2 class="text-2xl font-semibold text-white tracking-tight leading-[1.1] mb-1">Welcome</h2>
                 <p class="text-sm text-white/40">You're about to enter a live room. Choose how others will see you.</p>
             </div>
 
@@ -104,11 +104,11 @@ $roomCode = $roomCode ?? '';
                 <div id="copy-room-code" class="flex items-center justify-between rounded-lg bg-white/[0.02] border border-white/5 px-4 py-2 cursor-pointer hover:bg-white/[0.04] transition-colors group" title="Click to copy room code">
                     <div>
                         <p class="text-[10px] text-white/40 uppercase tracking-wider mb-1">Room Code</p>
-                        <span id="room-code-display" class="text-white items-center text-center font-intern tracking-[0.2em] text-lg font-medium">
+                        <span id="room-code-display" class="text-white items-center text-center font-mono tracking-[0.2em] text-lg font-medium">
                             <?= htmlspecialchars($roomCode, ENT_QUOTES) ?>
                         </span>
                     </div>
-                    <button type="button" class="flex items-center justify-center w-8 h-8 rounded-full bg-white/5 group-hover:bg-white/10 transition-colors" aria-label="Copy room code">
+                    <button type="button" class="flex items-center justify-center w-8 h-8 rounded-full transition-colors" aria-label="Copy room code">
                         <span class="material-symbols-outlined text-[16px] text-white/60 group-hover:text-white">content_copy</span>
                     </button>
                 </div>
@@ -116,7 +116,7 @@ $roomCode = $roomCode ?? '';
                 <div class="flex flex-col gap-2">
                     <label for="username" class="text-xs font-medium text-white/60 pl-1">Username</label>
                     <input id="username" type="text" placeholder="e.g., Relapse Queen" maxlength="20" autocomplete="off" autofocus
-                        class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/20 focus:ring-1 focus:ring-white/20 focus:bg-white/[0.07] transition-all"/>
+                        class="w-full px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/20 focus:ring-1 focus:ring-white/20 focus:bg-white/[0.04] transition-all"/>
                     <div class="text-red-400 pl-1 text-xs hidden" data-error="username"></div>
                 </div>
 
@@ -124,7 +124,7 @@ $roomCode = $roomCode ?? '';
                     <label for="enter-room-password" class="text-xs font-medium text-white/60 pl-1">Room Password</label>
                     <div class="relative w-full">
                         <input id="enter-room-password" type="password" placeholder="••••••••" autocomplete="off"
-                            class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-[13px] text-white outline-none focus:border-white/20 focus:ring-1 focus:ring-white/20 focus:bg-white/[0.07] transition-all room-password-input"/>
+                            class="w-full px-3 py-1.5 rounded-lg bg-white/[0.04] border border-white/5 placeholder:text-muted/60 text-[13px] text-white outline-none focus:border-white/20 focus:ring-1 focus:ring-white/20 focus:bg-white/[0.04] transition-all room-password-input"/>
                         <button type="button" class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6 text-white/30 hover:text-white/60 transition-colors select-none">
                             <span class="material-symbols-outlined text-[18px] password-icon">visibility</span>
                         </button>
@@ -133,9 +133,9 @@ $roomCode = $roomCode ?? '';
                 </div>
 
                 <button type="submit" id="enter-username-submit"
-                    class="w-full flex justify-center items-center gap-2 py-3.5 mt-2 rounded-lg text-sm font-semibold bg-white text-black hover:bg-gray-200 transition-colors shadow-[0_0_20px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(255,255,255,0.2)]">
+                    class="w-full flex justify-center items-center gap-2 py-3 mt-2 rounded-lg text-sm font-semibold bg-white/90 text-black hover:bg-gray-200 active:scale-[0.98] transition-all">
                     <span class="btn-spinner hidden w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin"></span>
-                    <span class="btn-text">Enter Lounge</span>
+                    <span class="btn-text font-semibold">Enter Room</span>
                 </button>
             </form>
         </div>

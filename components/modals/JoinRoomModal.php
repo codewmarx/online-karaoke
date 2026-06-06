@@ -36,7 +36,7 @@
             <button class="modal-cancel flex-1 flex justify-center text-white items-center py-2.5 rounded-lg text-sm font-light bg-white/5 hover:bg-white/10 transition-colors">
                 Cancel
             </button>
-            <button id="join-room-submit" type="submit" class="flex-1 flex justify-center items-center gap-2 py-2.5 rounded-lg text-sm font-light bg-white/80 text-black hover:bg-white/100 transition-colors">
+            <button id="join-room-submit" type="submit" class="flex-1 flex justify-center items-center gap-2 py-2.5 rounded-lg text-sm font-light bg-white/80 active:scale-[0.98] text-black hover:bg-white/100 transition-colors">
                 <span class="btn-spinner hidden w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin"></span>
                 <span class="btn-text font-semibold">Join Room</span>
             </button>

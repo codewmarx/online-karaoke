@@ -123,7 +123,7 @@ $roomCode = $roomCode ?? '';
                 <div id="enter-password-field" class="flex flex-col gap-2 transition-all duration-300 ease-in-out">
                     <label for="enter-room-password" class="text-xs font-medium text-white/60 pl-1">Room Password</label>
                     <div class="relative w-full">
-                        <input id="enter-room-password" type="password" placeholder="Enter password" autocomplete="off"
+                        <input id="enter-room-password" type="password" placeholder="••••••••" autocomplete="off"
                             class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-[13px] text-white outline-none focus:border-white/20 focus:ring-1 focus:ring-white/20 focus:bg-white/[0.07] transition-all room-password-input"/>
                         <button type="button" class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6 text-white/30 hover:text-white/60 transition-colors select-none">
                             <span class="material-symbols-outlined text-[18px] password-icon">visibility</span>

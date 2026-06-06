@@ -2,12 +2,10 @@
 $roomCode = $roomCode ?? '';
 ?>
 
-<div id="enter-username-modal" class="fixed inset-0 z-[100] flex bg-[#0a0a0a] animate-fade-in-up transition-all duration-700 select-none">
+<div id="enter-username-modal" class="fixed inset-0 z-[100] flex bg-black animate-fade-in-up transition-all duration-700 select-none">
     
-    <div class="hidden md:flex w-1/2 flex-col justify-between p-16 bg-gradient-to-br from-[#0c0c0e] to-[#050506] border-r border-white/5 relative overflow-hidden select-none">
+    <div class="hidden md:flex w-1/2 flex-col justify-between p-16  border-r border-white/5 relative overflow-hidden select-none">
     
-    <div class="absolute top-8 left-8 w-72 h-72 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-
         <div class="my-auto max-w-[420px] z-10 w-full mt-5 flex flex-col justify-center">
             <div class="mb-4">
                 <h1 class="text-4xl font-black text-white tracking-tight leading-[1.1] mb-2">
@@ -55,7 +53,7 @@ $roomCode = $roomCode ?? '';
                                 <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                             </svg>
                         </div>
-                        <p class="text-xs text-white/50 tracking-wide">Anyone in the room can add songs and</p>
+                        <p class="text-xs text-white/50 tracking-wide">Anyone in the room can add songs</p>
                     </div>
                     
                     <div class="flex items-center gap-3">
@@ -95,10 +93,10 @@ $roomCode = $roomCode ?? '';
 
     <div class="w-full md:w-1/2 flex items-center justify-center p-8 relative">
         
-        <div class="w-full max-w-[380px] flex flex-col bg-[#0a0a0a] animate-fade-in-up">
+        <div class="w-full max-w-[380px] flex flex-col bg-black animate-fade-in-up">
 
             <div class="mb-8">
-                <h2 class="text-2xl font-normal heading text-white tracking-tight mb-1">Welcome</h2>
+                <h2 class="text-2xl font-light heading text-white tracking-tight mb-1">Welcome</h2>
                 <p class="text-sm text-white/40">You're about to enter a live room. Choose how others will see you.</p>
             </div>
 
@@ -118,7 +116,7 @@ $roomCode = $roomCode ?? '';
                 <div class="flex flex-col gap-2">
                     <label for="username" class="text-xs font-medium text-white/60 pl-1">Username</label>
                     <input id="username" type="text" placeholder="e.g., Relapse Queen" maxlength="20" autocomplete="off" autofocus
-                        class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/30 focus:bg-white/[0.07] transition-all"/>
+                        class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-white text-[13px] outline-none focus:border-white/20 focus:ring-1 focus:ring-white/20 focus:bg-white/[0.07] transition-all"/>
                     <div class="text-red-400 pl-1 text-xs hidden" data-error="username"></div>
                 </div>
 
@@ -126,8 +124,8 @@ $roomCode = $roomCode ?? '';
                     <label for="enter-room-password" class="text-xs font-medium text-white/60 pl-1">Room Password</label>
                     <div class="relative w-full">
                         <input id="enter-room-password" type="password" placeholder="Enter password" autocomplete="off"
-                            class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-[13px] text-white outline-none focus:border-white/30 focus:bg-white/[0.07] transition-all room-password-input"/>
-                        <button type="button" class="password-toggle-btn absolute right-3 top-1/2 -translate-y-1/2 flex items-center justify-center w-8 h-8 text-white/30 hover:text-white/60 transition-colors select-none">
+                            class="w-full px-3 py-1.5 rounded-lg bg-white/5 border border-white/5 placeholder:text-muted/60 text-[13px] text-white outline-none focus:border-white/20 focus:ring-1 focus:ring-white/20 focus:bg-white/[0.07] transition-all room-password-input"/>
+                        <button type="button" class="absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6 text-white/30 hover:text-white/60 transition-colors select-none">
                             <span class="material-symbols-outlined text-[18px] password-icon">visibility</span>
                         </button>
                     </div>

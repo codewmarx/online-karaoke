@@ -81,6 +81,7 @@ import { flash } from '../ui/flash.js';
 
         privateToggle.addEventListener('change', (e) => {
             togglePasswordField();
+            clearErrors();
         });
 
         enforceUpperCaseMaxLength(roomCodeInput, 6);

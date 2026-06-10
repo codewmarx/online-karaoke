@@ -137,6 +137,9 @@ $roomCode = $roomCode ?? '';
                     <span class="btn-spinner hidden w-4 h-4 border-2 border-black/30 border-t-black rounded-full animate-spin"></span>
                     <span class="btn-text font-semibold">Enter Room</span>
                 </button>
+                <p class="text-center text-xs text-muted/50">
+                    By entering the room, you agree to our <a href="/terms" class="text-white/50 hover:underline">Terms of Service</a> and <a href="/privacy" class="text-white/50 hover:underline">Privacy Policy</a>.
+                </p>
             </form>
         </div>
     </div>
